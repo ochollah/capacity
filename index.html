@@ -554,6 +554,19 @@ ol,ul{padding:0;list-style:none}
 #lk-m b{color:var(--c);font-size:19px;font-family:var(--sans)}#lk-m p{margin:8px 0 14px}
 .lk-foot{margin-top:24px;color:var(--dim);font-size:14px;font-family:var(--sans)}
 @media (max-width:520px){.lk-t{padding:16px 14px}}
+/* share */
+#lk-sh{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:flex-end;justify-content:center;z-index:61}
+#lk-sh.o{display:flex}
+#lk-sh>div{background:var(--ink2);color:var(--chalk);max-width:640px;width:100%;padding:20px 20px calc(20px + env(safe-area-inset-bottom,0px));border-radius:12px 12px 0 0;border-top:3px solid var(--c);font-family:var(--sans)}
+#lk-sh b{color:var(--c);font-size:19px}
+#lk-shx{display:block;width:100%;margin:10px 0;background:rgba(255,255,255,.05);color:var(--chalk);border:1px solid var(--line);border-radius:6px;padding:8px;font:14px/1.5 var(--serif);resize:vertical;max-height:40vh}
+.lk-shb{display:flex;flex-wrap:wrap;gap:8px}
+.lk-shb .btn{text-decoration:none;justify-content:center;padding:0 14px;height:38px;display:inline-flex;align-items:center;color:var(--chalk)}
+.lk-sb{font-size:.75em;font-family:var(--sans);color:var(--c);background:none;border:1px solid var(--line);border-radius:999px;padding:0 9px;margin-left:6px;cursor:pointer;white-space:nowrap}
+.lk-sb:hover{background:rgba(242,182,76,.12)}
+.lk-skb{margin:4px 0 10px;height:34px}
+@media print{.lk-sb,.lk-skb,.lk-spr,#lk-ss,#lk-sh{display:none!important}}
+
 @media print{.lk-bar,.lk-prog,#lk-m{display:none!important}.lk-t{background:none;border-color:#999}.lk-vt{display:block!important}}
 </style>
 </head>
@@ -884,7 +897,7 @@ ol,ul{padding:0;list-style:none}
     <section class="sheet" id="sheet-lack" hidden aria-labelledby="h-lack">
       <div class="sh">
         <h2 id="h-lack">Why Believers Do Not Walk in Dominion</h2>
-        <p>Dominion is an inheritance, not a feeling. This study gives twelve keys that each close one gap between the authority we hold on paper and the authority we exercise in practice. Tap any scripture reference to read it, or turn on “Show all verses.”</p>
+        <p>Dominion is an inheritance, not a feeling. This study gives fifteen keys that each close one gap between the authority we hold on paper and the authority we exercise in practice. Tap any scripture reference to read it, or turn on “Show all verses.”</p>
       </div>
       <div class="lk-wrap">
         <div class="lk-bar" id="lk-bar"></div><div class="lk-prog"><i id="lk-pg"></i></div>
@@ -3357,7 +3370,90 @@ const S={
 "Heb 12:16":"Lest there be any fornicator, or profane person, as Esau, who for one morsel of meat sold his birthright.",
 "Phil 2:9":"Wherefore God also hath highly exalted him, and given him a name which is above every name:",
 "Matt 4:19-20":"And he saith unto them, Follow me, and I will make you fishers of men. And they straightway left their nets, and followed him.",
-"Rev 2:4":"Nevertheless I have somewhat against thee, because thou hast left thy first love."
+"Rev 2:4":"Nevertheless I have somewhat against thee, because thou hast left thy first love.",
+"Jas 5:16":"Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.",
+"Jas 5:17-18":"Elias was a man subject to like passions as we are, and he prayed earnestly that it might not rain: and it rained not on the earth by the space of three years and six months. And he prayed again, and the heaven gave rain, and the earth brought forth her fruit.",
+"Jas 4:2":"Ye lust, and have not: ye kill, and desire to have, and cannot obtain: ye fight and war, yet ye have not, because ye ask not.",
+"Eph 6:18":"Praying always with all prayer and supplication in the Spirit, and watching thereunto with all perseverance and supplication for all saints;",
+"Jude 1:20":"But ye, beloved, building up yourselves on your most holy faith, praying in the Holy Ghost,",
+"Rom 8:26":"Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered.",
+"1 Cor 14:14-15":"For if I pray in an unknown tongue, my spirit prayeth, but my understanding is unfruitful. What is it then? I will pray with the spirit, and I will pray with the understanding also: I will sing with the spirit, and I will sing with the understanding also.",
+"John 4:24":"God is a Spirit: and they that worship him must worship him in spirit and in truth.",
+"Gal 4:6":"And because ye are sons, God hath sent forth the Spirit of his Son into your hearts, crying, Abba, Father.",
+"1 Thess 5:17":"Pray without ceasing.",
+"Luke 18:1":"And he spake a parable unto them to this end, that men ought always to pray, and not to faint;",
+"Luke 18:7":"And shall not God avenge his own elect, which cry day and night unto him, though he bear long with them?",
+"Luke 11:8":"I say unto you, Though he will not rise and give him, because he is his friend, yet because of his importunity he will rise and give him as many as he needeth.",
+"Col 4:2":"Continue in prayer, and watch in the same with thanksgiving;",
+"Col 4:12":"Epaphras, who is one of you, a servant of Christ, saluteth you, always labouring fervently for you in prayers, that ye may stand perfect and complete in all the will of God.",
+"Isa 62:6-7":"I have set watchmen upon thy walls, O Jerusalem, which shall never hold their peace day nor night: ye that make mention of the LORD, keep not silence, And give him no rest, till he establish, and till he make Jerusalem a praise in the earth.",
+"Ps 55:17":"Evening, and morning, and at noon, will I pray, and cry aloud: and he shall hear my voice.",
+"Ps 2:8":"Ask of me, and I shall give thee the heathen for thine inheritance, and the uttermost parts of the earth for thy possession.",
+"Acts 12:5":"Peter therefore was kept in prison: but prayer was made without ceasing of the church unto God for him.",
+"Acts 1:14":"These all continued with one accord in prayer and supplication, with the women, and Mary the mother of Jesus, and with his brethren.",
+"Acts 2:4":"And they were all filled with the Holy Ghost, and began to speak with other tongues, as the Spirit gave them utterance.",
+"Acts 4:31":"And when they had prayed, the place was shaken where they were assembled together; and they were all filled with the Holy Ghost, and they spake the word of God with boldness.",
+"Acts 16:25-26":"And at midnight Paul and Silas prayed, and sang praises unto God: and the prisoners heard them. And suddenly there was a great earthquake, so that the foundations of the prison were shaken: and immediately all the doors were opened, and every one’s bands were loosed.",
+"Matt 26:40-41":"And he cometh unto the disciples, and findeth them asleep, and saith unto Peter, What, could ye not watch with me one hour? Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak.",
+"Luke 22:44":"And being in an agony he prayed more earnestly: and his sweat was as it were great drops of blood falling down to the ground.",
+"Heb 5:7":"Who in the days of his flesh, when he had offered up prayers and supplications with strong crying and tears unto him that was able to save him from death, and was heard in that he feared;",
+"1 Kgs 18:42":"So Ahab went up to eat and to drink. And Elijah went up to the top of Carmel; and he cast himself down upon the earth, and put his face between his knees,",
+"Gen 32:26":"And he said, Let me go, for the day breaketh. And he said, I will not let thee go, except thou bless me.",
+"1 Sam 1:15":"And Hannah answered and said, No, my lord, I am a woman of a sorrowful spirit: I have drunk neither wine nor strong drink, but have poured out my soul before the LORD.",
+"Dan 9:3":"And I set my face unto the Lord God, to seek by prayer and supplications, with fasting, and sackcloth, and ashes:",
+"Neh 1:4":"And it came to pass, when I heard these words, that I sat down and wept, and mourned certain days, and fasted, and prayed before the God of heaven,",
+"Zech 12:10":"And I will pour upon the house of David, and upon the inhabitants of Jerusalem, the spirit of grace and of supplications: and they shall look upon me whom they have pierced, and they shall mourn for him, as one mourneth for his only son, and shall be in bitterness for him, as one that is in bitterness for his firstborn.",
+"Rom 12:1":"I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.",
+"Rom 6:16":"Know ye not, that to whom ye yield yourselves servants to obey, his servants ye are to whom ye obey; whether of sin unto death, or of obedience unto righteousness?",
+"Rom 6:19":"I speak after the manner of men because of the infirmity of your flesh: for as ye have yielded your members servants to uncleanness and to iniquity unto iniquity; even so now yield your members servants to righteousness unto holiness.",
+"1 Cor 6:20":"For ye are bought with a price: therefore glorify God in your body, and in your spirit, which are God’s.",
+"1 Cor 6:19-20":"What? know ye not that your body is the temple of the Holy Ghost which is in you, which ye have of God, and ye are not your own? For ye are bought with a price: therefore glorify God in your body, and in your spirit, which are God’s.",
+"Gal 2:20":"I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me: and the life which I now live in the flesh I live by the faith of the Son of God, who loved me, and gave himself for me.",
+"Luke 9:23":"And he said to them all, If any man will come after me, let him deny himself, and take up his cross daily, and follow me.",
+"Heb 10:5":"Wherefore when he cometh into the world, he saith, Sacrifice and offering thou wouldest not, but a body hast thou prepared me:",
+"Heb 13:15-16":"By him therefore let us offer the sacrifice of praise to God continually, that is, the fruit of our lips giving thanks to his name. But to do good and to communicate forget not: for with such sacrifices God is well pleased.",
+"Ps 51:17":"The sacrifices of God are a broken spirit: a broken and a contrite heart, O God, thou wilt not despise.",
+"Lev 6:13":"The fire shall ever be burning upon the altar; it shall never go out.",
+"1 Sam 15:22":"And Samuel said, Hath the LORD as great delight in burnt offerings and sacrifices, as in obeying the voice of the LORD? Behold, to obey is better than sacrifice, and to hearken than the fat of rams.",
+"1 Kgs 18:30":"And Elijah said unto all the people, Come near unto me. And all the people came near unto him. And he repaired the altar of the LORD that was broken down.",
+"2 Chr 7:1":"Now when Solomon had made an end of praying, the fire came down from heaven, and consumed the burnt offering and the sacrifices; and the glory of the LORD filled the house.",
+"Dan 3:28":"Then Nebuchadnezzar spake, and said, Blessed be the God of Shadrach, Meshach, and Abednego, who hath sent his angel, and delivered his servants that trusted in him, and have changed the king’s word, and yielded their bodies, that they might not serve nor worship any god, except their own God.",
+"Mark 14:8":"She hath done what she could: she is come aforehand to anoint my body to the burying.",
+"Luke 21:4":"For all these have of their abundance cast in unto the offerings of God: but she of her penury hath cast in all the living that she had.",
+"Isa 6:8":"Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for us? Then said I, Here am I; send me.",
+"Phil 2:17":"Yea, and if I be offered upon the sacrifice and service of your faith, I joy, and rejoice with you all.",
+"2 Tim 4:6":"For I am now ready to be offered, and the time of my departure is at hand.",
+"Acts 5:2":"And kept back part of the price, his wife also being privy to it, and brought a certain part, and laid it at the apostles’ feet.",
+"John 12:24":"Verily, verily, I say unto you, Except a corn of wheat fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit.",
+"Matt 16:25":"For whosoever will save his life shall lose it: and whosoever will lose his life for my sake shall find it.",
+"Rev 12:11":"And they overcame him by the blood of the Lamb, and by the word of their testimony; and they loved not their lives unto the death.",
+"Eph 1:20-21":"Which he wrought in Christ, when he raised him from the dead, and set him at his own right hand in the heavenly places, Far above all principality, and power, and might, and dominion, and every name that is named, not only in this world, but also in that which is to come:",
+"Col 3:1-3":"If ye then be risen with Christ, seek those things which are above, where Christ sitteth on the right hand of God. Set your affection on things above, not on things on the earth. For ye are dead, and your life is hid with Christ in God.",
+"Phil 3:20":"For our conversation is in heaven; from whence also we look for the Saviour, the Lord Jesus Christ:",
+"Col 1:27":"To whom God would make known what is the riches of the glory of this mystery among the Gentiles; which is Christ in you, the hope of glory:",
+"Ps 91:1":"He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.",
+"Ps 91:9":"Because thou hast made the LORD, which is my refuge, even the most High, thy habitation;",
+"Ps 91:10":"There shall no evil befall thee, neither shall any plague come nigh thy dwelling.",
+"Ps 90:1":"LORD, thou hast been our dwelling place in all generations.",
+"1 John 4:13":"Hereby know we that we dwell in him, and he in us, because he hath given us of his Spirit.",
+"Heb 10:12":"But this man, after he had offered one sacrifice for sins for ever, sat down on the right hand of God;",
+"Heb 1:3":"Who being the brightness of his glory, and the express image of his person, and upholding all things by the word of his power, when he had by himself purged our sins, sat down on the right hand of the Majesty on high;",
+"Heb 4:9-10":"There remaineth therefore a rest to the people of God. For he that is entered into his rest, he also hath ceased from his own works, as God did from his.",
+"Heb 4:10":"For he that is entered into his rest, he also hath ceased from his own works, as God did from his.",
+"Ps 27:5":"For in the time of trouble he shall hide me in his pavilion: in the secret of his tabernacle shall he hide me; he shall set me up upon a rock.",
+"Ps 23:6":"Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever.",
+"Ex 33:14":"And he said, My presence shall go with thee, and I will give thee rest.",
+"Rev 3:21":"To him that overcometh will I grant to sit with me in my throne, even as I also overcame, and am set down with my Father in his throne.",
+"Luke 22:28-30":"Ye are they which have continued with me in my temptations. And I appoint unto you a kingdom, as my Father hath appointed unto me; That ye may eat and drink at my table in my kingdom, and sit on thrones judging the twelve tribes of Israel.",
+"1 Cor 6:2-3":"Do ye not know that the saints shall judge the world? and if the world shall be judged by you, are ye unworthy to judge the smallest matters? Know ye not that we shall judge angels? how much more things that pertain to this life?",
+"Luke 10:39":"And she had a sister called Mary, which also sat at Jesus’ feet, and heard his word.",
+"Luke 10:40":"But Martha was cumbered about much serving, and came to him, and said, Lord, dost thou not care that my sister hath left me to serve alone? bid her therefore that she come and help me.",
+"2 Sam 9:7":"And David said unto him, Fear not: for I will surely shew thee kindness for Jonathan thy father’s sake, and will restore thee all the land of Saul thy father; and thou shalt eat bread at my table continually.",
+"2 Sam 9:13":"So Mephibosheth dwelt in Jerusalem: for he did eat continually at the king’s table; and was lame on both his feet.",
+"Gen 28:16-17":"And Jacob awaked out of his sleep, and he said, Surely the LORD is in this place; and I knew it not. And he was afraid, and said, How dreadful is this place! this is none other but the house of God, and this is the gate of heaven.",
+"Song 2:3":"As the apple tree among the trees of the wood, so is my beloved among the sons. I sat down under his shadow with great delight, and his fruit was sweet to my taste.",
+"John 13:23":"Now there was leaning on Jesus’ bosom one of his disciples, whom Jesus loved.",
+"Acts 7:55":"But he, being full of the Holy Ghost, looked up stedfastly into heaven, and saw the glory of God, and Jesus standing on the right hand of God,"
 };
 const T=[
 {t:"Worship at the Footstool",tag:"Dominion and subjection are one covenant.",
@@ -3466,9 +3562,37 @@ obj:"To put Christ first in everything, so that He puts us first as His chosen i
 pts:["<b>The command is “first.”</b> “Seek ye first the kingdom of God” ([[Matt 6:33]]). First is a rank, not only a time slot. The first and great commandment is to love God with all the heart, soul and mind ([[Matt 22:37-38]]), and “Thou shalt have no other gods before me” ([[Exod 20:3]]).","<b>The promise is reciprocal.</b> Seek Him first, and “all these things shall be added unto you” ([[Matt 6:33]]; [[Luke 12:31-32]]). Of the one who sets his love on Him, God says, “I will set him on high” ([[Ps 91:14]]). “Them that honour me I will honour” ([[1 Sam 2:30]]), and “if any man serve me, him will my Father honour” ([[John 12:26]]). The one who makes Christ his priority becomes His priority.","<b>Priority is proved by what we release first.</b> Elijah asked the widow for the first cake, and her barrel of meal never failed ([[1 Kgs 17:13]]; [[1 Kgs 17:16]]). Abraham did not withhold his only son ([[Gen 22:12]]) and heard that his seed would “possess the gate of his enemies” ([[Gen 22:17]]).","<b>Wrong order forfeits authority.</b> Adam hearkened to the voice of his wife above God’s command, and the ground was cursed ([[Gen 3:17]]). Eli honoured his sons above God (1 Sam 2:29), and his house lost its place before the Lord ([[1 Sam 2:30]]). Esau put one meal above his birthright ([[Heb 12:16]]).","<b>The chosen are used as instruments.</b> Zerubbabel put the Lord’s house first (Hag 1:7-8, 14), and the Lord promised to “make thee as a signet: for I have chosen thee” ([[Hag 2:23]]). A signet is the instrument that stamps a king’s authority on a document. Paul was “a chosen vessel” ([[Acts 9:15]]). We are to yield our members “as instruments of righteousness unto God” ([[Rom 6:13]]) and become “a vessel unto honour…meet for the master’s use” ([[2 Tim 2:21]]).","<b>Hierarchy is how authority flows.</b> Authority works only under authority. The centurion commanded because he himself was “under authority” ([[Matt 8:9]]). Christ is head over all things to the church ([[Eph 1:22]]), and the believer who sits beneath the Head can speak with the Head’s authority. A believer who takes a place outside the order finds that authority does not follow.","<b>Priority is a daily choice.</b> Jesus lived by it: “I must be about my Father’s business” ([[Luke 2:49]]). The Father then “highly exalted him” ([[Phil 2:9]]). Mary chose “that good part, which shall not be taken away from her” ([[Luke 10:41-42]]) while Martha was careful about many things."],
 ex:[["Solomon","He asked first for an understanding heart, not for riches. God gave wisdom and “that which thou hast not asked, both riches, and honour” ([[1 Kgs 3:13]])."],["Zerubbabel","He built God’s house first and was named God’s signet ([[Hag 2:23]]). The drought ended with the word, “from this day will I bless you” ([[Hag 2:19]])."],["The widow of Zarephath","She served the prophet first from her last meal and oil ([[1 Kgs 17:13]]). Her barrel of meal “wasted not” ([[1 Kgs 17:16]])."],["Abraham","He put the promised son on the altar in obedience ([[Gen 22:12]]), and heard that his seed would possess the gate of his enemies ([[Gen 22:17]])."],["Daniel","He “purposed in his heart” not to defile himself ([[Dan 1:8]]), prayed three times a day even under the royal decree (Dan 6:10), and was found “ten times better” than all the wise men ([[Dan 1:20]]). He “prospered in the reign of Darius” ([[Dan 6:28]])."],["The first disciples","“They straightway left their nets, and followed him” ([[Matt 4:19-20]]). Called to be fishers of men, they were later ordained to bring forth fruit that remains ([[John 15:16]])."],["Mary of Bethany","She chose “that good part” at His feet ([[Luke 10:41-42]]), and Jesus defended her choice."],["Esau (the warning)","He sold his birthright for one morsel of meat ([[Heb 12:16]]). A wrong priority traded a position of authority for a meal."],["The church in Ephesus (the warning)","Hard-working and patient, yet “thou hast left thy first love” ([[Rev 2:4]]). Work had replaced the first place of love (Rev 2:2-5)."]],
 link:"Believers lack dominion when Christ is one priority among many instead of the first, and when their lives are out of order, with family, career, comfort or even ministry sitting where He should sit. God honours those who honour Him. If Christ is second, authority flows to someone else’s throne; if He is first, He sets us on high ([[Ps 91:14]]). Put Him first and He makes you the instrument through whom He rules.",
-next:"Complete: the twelve keys now form one chain.",
+next:"Next: three more keys complete the study: fervent prayer in the Spirit, the living sacrifice, and being seated with Christ.",
 ab:["The thief steals, kills and destroys ([[John 10:10]]), and he thrives where Christ is one priority among many. Abundance is “added” to those who seek first the Kingdom ([[Matt 6:33]]). A believer with scrambled priorities sows much and brings in little ([[Hag 1:9]]); a believer who honours Christ first is honoured by the Father ([[John 12:26]]) and receives life more abundantly.","Father, I put You first. Add what You will, and make me Your priority and Your instrument for abundant life ([[John 10:10]]; [[Matt 6:33]])."],
 pr:[["Rank","Lord, I give You first place in my heart, time, money, family and plans ([[Col 1:18]]; [[Matt 22:37-38]])."],["Seek","I seek first Your kingdom and Your righteousness ([[Matt 6:33]]). I trust You to add all things."],["Yield","I yield my members as instruments of righteousness unto You ([[Rom 6:13]]). Make me a vessel unto honour, meet for Your use ([[2 Tim 2:21]])."],["Declare","I honour You, and You honour me ([[1 Sam 2:30]]). Make me as a signet in Your hand ([[Hag 2:23]])."]]}
+,
+{t:"Fervent Prayer in the Spirit, Without Ceasing",tag:"Heirs must ask for the inheritance, and the Spirit teaches them how.",
+def:"Fervent prayer is earnest, persistent prayer that comes from the heart: “The effectual fervent prayer of a righteous man availeth much” ([[Jas 5:16]]). Prayer in the Spirit is prayer led and empowered by the Holy Spirit, who helps our weakness and “maketh intercession for us with groanings which cannot be uttered” ([[Rom 8:26]]; [[Eph 6:18]]; [[Jude 1:20]]). “Without ceasing” describes a life that stays in unbroken communion and returns to prayer until the answer comes ([[1 Thess 5:17]]; [[Luke 18:1]]).",
+obj:"To make prayer the continual, Spirit-led channel through which heirs ask for their inheritance, so that heaven’s decisions are released on earth and every other key is switched on.",
+pts:["<b>Dominion is received by asking.</b> The Father says to the Son, “Ask of me, and I shall give thee the heathen for thine inheritance” ([[Ps 2:8]]), and the heirs of Christ share the same pattern. The warning is plain: “ye have not, because ye ask not” ([[Jas 4:2]]).","<b>Fervency is the mark of prayer that prevails.</b> Elijah “was a man subject to like passions as we are, and he prayed earnestly”, and the heavens shut and opened ([[Jas 5:17-18]]). Jesus Himself “prayed more earnestly” in Gethsemane ([[Luke 22:44]]) and offered “prayers and supplications with strong crying and tears” ([[Heb 5:7]]). Epaphras was “always labouring fervently for you in prayers” ([[Col 4:12]]).","<b>The Spirit supplies what we lack.</b> We “know not what we should pray for as we ought”, so the Spirit helps ([[Rom 8:26]]). He cries “Abba, Father” in our hearts ([[Gal 4:6]]). God seeks worshippers “in spirit and in truth” ([[John 4:24]]). Paul prays in both ways: “I will pray with the spirit, and I will pray with the understanding also” ([[1 Cor 14:14-15]]). Spirit and understanding go together.","<b>Without ceasing means persistent and unbroken.</b> “Pray without ceasing” ([[1 Thess 5:17]]); “men ought always to pray, and not to faint” ([[Luke 18:1]]); “continue in prayer, and watch in the same with thanksgiving” ([[Col 4:2]]). God’s watchmen “keep not silence, and give him no rest” until He establishes His purpose ([[Isa 62:6-7]]). Hours are fixed too: “Evening, and morning, and at noon, will I pray” ([[Ps 55:17]]).","<b>Persistence is honoured.</b> The friend at midnight received “because of his importunity” ([[Luke 11:8]]), and God will “avenge his own elect, which cry day and night unto him” ([[Luke 18:7]]). Jacob said, “I will not let thee go, except thou bless me” ([[Gen 32:26]]).","<b>Together, prayer shakes places.</b> “When they had prayed, the place was shaken” and they were filled with boldness ([[Acts 4:31]]). Paul and Silas prayed and sang at midnight, and the prison doors opened ([[Acts 16:25-26]]). The church prayed “without ceasing” for Peter ([[Acts 12:5]]), and the angel came (Acts 12:7).","<b>The flesh is weak, so we watch.</b> “Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak” ([[Matt 26:40-41]]). The Spirit is poured out as “the spirit of grace and of supplications” ([[Zech 12:10]]), and prayer sustained in the Spirit keeps the body awake."],
+ex:[["Elijah","Went up Carmel, cast himself down with his face between his knees ([[1 Kgs 18:42]]), and prayed until the cloud came (1 Kgs 18:43-45). He prayed again and “the heaven gave rain” ([[Jas 5:17-18]])."],["Hannah","“I have poured out my soul before the LORD” ([[1 Sam 1:15]]). Her fervent prayer in the temple became the birth of Samuel (1 Sam 1:19-20)."],["Jacob at Peniel","Wrestled until daybreak and refused to let go without a blessing ([[Gen 32:26]]). He left with a new name and a limp (Gen 32:28-31)."],["Daniel","“I set my face unto the Lord God, to seek by prayer and supplications, with fasting” ([[Dan 9:3]]). The answer began “at the beginning of thy supplications” (Dan 9:23)."],["Nehemiah","He sat down, wept, mourned, fasted and prayed for days ([[Neh 1:4]]). That prayer opened the way to rebuild Jerusalem’s wall (Neh 2:4-8)."],["The early church","They “continued with one accord in prayer and supplication” ([[Acts 1:14]]) and were filled with the Holy Ghost ([[Acts 2:4]]). They later prayed and the place was shaken ([[Acts 4:31]])."],["Paul and Silas","Prayed and sang praises at midnight in prison, and every door was opened ([[Acts 16:25-26]])."],["The persistent widow and the friend at midnight","Two parables that teach importunity: Luke 18:1-8 and [[Luke 11:8]]. The one who keeps asking receives."],["Jesus","Rose a great while before day to pray in a solitary place (Mark 1:35), spent nights in prayer (Luke 6:12), and prayed with strong crying and tears ([[Heb 5:7]])."]],
+link:"Believers lack dominion when prayer is occasional, formal, or only in the mind. Heirs must ask for the inheritance ([[Ps 2:8]]; [[Jas 4:2]]). Without fervent, Spirit-led prayer, heaven’s decisions are not released on earth, angels are not given assignments, and the courts are not entered. Prayerlessness leaves the authority on paper and the believer on the floor.",
+next:"Next: prayer in the Spirit rises from a body on the altar, so we offer the body as a living sacrifice.",
+ab:["The thief steals, kills and destroys ([[John 10:10]]), and prayerlessness leaves the door open to him. A believer who prays without ceasing keeps the supply line to the Giver of abundance open. “Ask, and it shall be given you” (Matt 7:7), and “whatsoever ye shall ask in my name, that will I do” (John 14:13). Without prayer a believer has life but asks for little, and “ye have not, because ye ask not” ([[Jas 4:2]]).","Father, I have life. Teach me to pray in the Spirit without ceasing, and give me the abundance You have prepared for Your heirs ([[John 10:10]]; [[Jas 4:2]])."],
+pr:[["Yield","Holy Spirit, help my weakness. Pray through me with groanings that cannot be uttered ([[Rom 8:26]])."],["Fervent","Let my prayer be fervent and effectual. I will not faint ([[Jas 5:16]]; [[Luke 18:1]])."],["Persist","I pray in the Spirit always, with all perseverance and supplication for all saints ([[Eph 6:18]]). I build myself up on my most holy faith ([[Jude 1:20]])."],["Ask","Father, I ask for my inheritance: the nations, my household and my assignment ([[Ps 2:8]]). I keep asking until I receive ([[Luke 11:8]])."]]},
+{t:"A Living Sacrifice",tag:"Fire falls on altars, not on spectators.",
+def:"“I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service” ([[Rom 12:1]]). The living sacrifice is the believer’s whole body, with its time, strength, appetites and plans, placed on God’s altar to be used by Him. The Old Testament sacrifice died once; the living sacrifice must be placed on the altar again each day ([[Luke 9:23]]).",
+obj:"To present the body on the altar as holy and acceptable, so that the fire of God can fall on the offering and the believer can be used as an instrument of His rule.",
+pts:["<b>The body is the first altar.</b> “Present your bodies” ([[Rom 12:1]]). The offering is holy, acceptable and reasonable, and it comes “by the mercies of God”, so it is a response to grace and not a way of earning it. The renewing of the mind follows ([[Rom 12:2]]).","<b>Christ gave the pattern.</b> “Sacrifice and offering thou wouldest not, but a body hast thou prepared me” ([[Heb 10:5]]). He said, “not my will, but thine, be done” ([[Luke 22:42]]), and became obedient unto death ([[Phil 2:8]]). The Head offered His body, and the members follow.","<b>We are not our own.</b> “Ye are bought with a price: therefore glorify God in your body” ([[1 Cor 6:20]]; [[1 Cor 6:19]]). “I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me” ([[Gal 2:20]]). Jesus said, “let him deny himself, and take up his cross daily, and follow me” ([[Luke 9:23]]).","<b>A body that is not on the altar belongs to another.</b> “To whom ye yield yourselves servants to obey, his servants ye are” ([[Rom 6:16]]). We are to yield our members as “instruments of righteousness unto God” ([[Rom 6:13]]), as we once yielded them to uncleanness ([[Rom 6:19]]).","<b>The fire falls on the altar.</b> Elijah repaired the altar that was broken down, and the fire fell and consumed the sacrifice ([[1 Kgs 18:30]]; 1 Kgs 18:38). When Solomon finished praying, fire came down and the glory of the LORD filled the house ([[2 Chr 7:1]]). God asks that the fire on the altar never go out ([[Lev 6:13]]).","<b>Obedience and a broken heart are the heart of sacrifice.</b> “To obey is better than sacrifice” ([[1 Sam 15:22]]). “The sacrifices of God are a broken spirit” ([[Ps 51:17]]). Our lips and good works are also sacrifices: “the sacrifice of praise to God continually” and “to do good and to communicate forget not” ([[Heb 13:15-16]]).","<b>Death on the altar produces fruit.</b> “Except a corn of wheat fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit” ([[John 12:24]]). “Whosoever will lose his life for my sake shall find it” ([[Matt 16:25]]). The overcomers “loved not their lives unto the death” ([[Rev 12:11]])."],
+ex:[["Abraham and Isaac","Called to offer his only son on the mountain God showed him ([[Gen 22:2]]). He withheld nothing ([[Gen 22:12]]), and received the promise of possessing the gate of his enemies (Gen 22:17)."],["Shadrach, Meshach and Abednego","“Yielded their bodies, that they might not serve nor worship any god, except their own God” ([[Dan 3:28]]). Fire could not touch them (Dan 3:25-27)."],["Elijah at Carmel","Repaired the broken altar ([[1 Kgs 18:30]]), and the fire of the LORD fell (1 Kgs 18:38). The altar repaired first, the fire came second."],["Solomon’s dedication","Fire came down from heaven and consumed the sacrifices, and the glory filled the house ([[2 Chr 7:1]])."],["Mary of Bethany","“She hath done what she could” ([[Mark 14:8]]). She broke the alabaster box on His body and gave Him the best she had."],["The poor widow","“She of her penury hath cast in all the living that she had” ([[Luke 21:4]]). Jesus called her gift greater than the gifts of the rich."],["Isaiah","Cleansed by the coal from the altar (Isa 6:6-7), he answered, “Here am I; send me” ([[Isa 6:8]])."],["Paul","“If I be offered upon the sacrifice and service of your faith, I joy” ([[Phil 2:17]]). At the end, “I am now ready to be offered” ([[2 Tim 4:6]])."],["Saul (the warning)","Kept the best of the spoil for sacrifice and lost the kingdom ([[1 Sam 15:22]]). Ritual without obedience is not an offering."],["Ananias and Sapphira (the warning)","“Kept back part of the price” and brought a part ([[Acts 5:2]]). They died for pretending to give all (Acts 5:3-10)."]],
+link:"Believers lack dominion when they offer songs, prayers and money but keep the body, with its time, appetites and ambitions. Fire falls on altars, not on spectators. A body not on the altar still serves another master ([[Rom 6:16]]), so authority does not rest on it. The living sacrifice is what turns members into instruments ([[Rom 6:13]]).",
+next:"Next: those who are on the altar are the ones God seats with Christ.",
+ab:["The thief steals, kills and destroys ([[John 10:10]]), and he gets what is kept off the altar. The grain of wheat that dies bears “much fruit” ([[John 12:24]]), and Jesus said we shall find our lives by losing them ([[Matt 16:25]]). Abundance comes through the altar: God gives back what is placed on it and multiplies it. A believer who keeps back the body lives with life but not the fruit.","Lord, I place my body on Your altar. Let the fire fall, and let abundant life flow from my surrender ([[John 10:10]]; [[Rom 12:1]])."],
+pr:[["Present","Father, by Your mercies I present my body as a living sacrifice, holy and acceptable ([[Rom 12:1]])."],["Surrender","I am not my own; I was bought with a price. I glorify You in my body and spirit ([[1 Cor 6:19-20]]; [[Gal 2:20]])."],["Yield","I yield every member of my body as an instrument of righteousness unto You ([[Rom 6:13]]). I take up my cross daily ([[Luke 9:23]])."],["Fire","Let the fire of God fall on my altar and never go out ([[Lev 6:13]]; [[2 Chr 7:1]]). Here am I; send me ([[Isa 6:8]])."]]},
+{t:"Seated with Christ in the Dwelling Place of the Most High",tag:"You sit with Christ where Christ is at home, and where you are His home.",
+def:"God “hath raised us up together, and made us sit together in heavenly places in Christ Jesus” ([[Eph 2:6]]). Christ was seated “at his own right hand in the heavenly places, far above all principality, and power, and might, and dominion” ([[Eph 1:20-21]]). That seat is given by grace, but it is lived in through a two-way dwelling: Christ in us, “the hope of glory” ([[Col 1:27]]), and us in Him, making “the most High” our habitation ([[Ps 91:9]]). When we are His dwelling place, the Son of man finally has somewhere to lay His head ([[Luke 9:58]]).",
+obj:"To live from the seat that Christ has given, by dwelling in the Most High and becoming a dwelling place for Christ, so that the Son of man rests in us and we rule with Him.",
+pts:["<b>The seat is already given.</b> We are raised and seated with Christ ([[Eph 2:6]]). We are told to seek the things above, “where Christ sitteth on the right hand of God”, because our life “is hid with Christ in God” ([[Col 3:1-3]]). Our citizenship is in heaven ([[Phil 3:20]]). The seat is real before we feel it.","<b>The dwelling is mutual.</b> Christ dwells in us ([[Col 1:27]]; [[John 14:23]]), and we dwell in Him: “He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty” ([[Ps 91:1]]). “Because thou hast made the LORD…thy habitation” ([[Ps 91:9]]). “Lord, thou hast been our dwelling place in all generations” ([[Ps 90:1]]). “Hereby know we that we dwell in him, and he in us” ([[1 John 4:13]]); “Abide in me, and I in you” ([[John 15:4]]).","<b>The seat follows the sacrifice.</b> Christ “after he had offered one sacrifice for sins for ever, sat down on the right hand of God” ([[Heb 10:12]]; [[Heb 1:3]]). In the same way, we present our bodies ([[Rom 12:1]]) and then rest in His finished work: “There remaineth therefore a rest to the people of God” ([[Heb 4:9-10]]). We cannot sit down while still trying to climb up.","<b>A dwelling place under the Most High carries protection and dominion.</b> Because the Most High is our habitation, “There shall no evil befall thee, neither shall any plague come nigh thy dwelling” ([[Ps 91:10]]), and we “tread upon the lion and adder” ([[Ps 91:13]]). In the time of trouble He hides us in His pavilion and sets us “up upon a rock” ([[Ps 27:5]]).","<b>The Son of man gets His resting place.</b> “The heaven is my throne… where is the house that ye build unto me? and where is the place of my rest?” ([[Isa 66:1]]). “This is my rest for ever: here will I dwell” ([[Ps 132:13-14]]). When we become His house ([[Eph 2:22]]), the Son of man who “hath not where to lay his head” ([[Luke 9:58]]) rests in us, and we rest in Him: “My presence shall go with thee, and I will give thee rest” ([[Ex 33:14]]).","<b>To sit with Him is to share His throne.</b> “To him that overcometh will I grant to sit with me in my throne, even as I also overcame” ([[Rev 3:21]]). Jesus appointed a kingdom to His disciples, that they “sit on thrones” ([[Luke 22:28-30]]), and “the saints shall judge the world” ([[1 Cor 6:2-3]]). The same Lord who said “Sit thou at my right hand, until I make thine enemies thy footstool” ([[Ps 110:1]]) brings His people into that rule.","<b>The door comes before the throne.</b> In the same letter, Christ stands at the door and knocks ([[Rev 3:20]]), then promises the throne to the overcomer ([[Rev 3:21]]). First He is let in, then we are seated with Him. Mary sat at His feet before she was ever commended ([[Luke 10:39]]), while Martha, “cumbered about much serving”, stood and complained ([[Luke 10:40]])."],
+ex:[["Mephibosheth","Lame on both feet and living in Lo-debar (2 Sam 9:4), he was brought to the king: “thou shalt eat bread at my table continually” ([[2 Sam 9:7]]). He “did eat continually at the king’s table” ([[2 Sam 9:13]]). The seat was a gift to the crippled."],["Mary of Bethany","“Sat at Jesus’ feet, and heard his word” ([[Luke 10:39]]). She made His presence her seat, and He defended her choice (Luke 10:42)."],["Jacob at Bethel","Woke and said, “Surely the LORD is in this place… this is none other but the house of God, and this is the gate of heaven” ([[Gen 28:16-17]]). A stone pillow became a gate to heaven."],["David","“I will dwell in the house of the LORD for ever” ([[Ps 23:6]]). He asked to dwell there all the days of his life and was hidden in the secret of His tabernacle ([[Ps 27:5]])."],["The Shulamite bride","“I sat down under his shadow with great delight, and his fruit was sweet to my taste” ([[Song 2:3]]). Rest in His shadow yields His fruit."],["John","The disciple “leaning on Jesus’ bosom” ([[John 13:23]]). Closeness at the table was his place; he later received the revelation of the throne (Rev 4:1-2)."],["Stephen","Under attack, he looked up and “saw the glory of God, and Jesus standing on the right hand of God” ([[Acts 7:55]]). The seat of heaven is visible to those who dwell in it, even in the midst of persecution."],["Moses","“My presence shall go with thee, and I will give thee rest” ([[Ex 33:14]]). The presence of God was his dwelling in the wilderness."],["Martha (the warning)","“Cumbered about much serving” ([[Luke 10:40]]). Service without sitting at His feet produced care and trouble, not rule (Luke 10:41)."],["The church in Laodicea (the warning)","Christ was outside the door ([[Rev 3:20]]), and the seat on His throne was promised to the overcomer ([[Rev 3:21]]). They had the promise of the seat without the dwelling."]],
+link:"Believers lack dominion when they claim the heavenly seat but do not dwell in it. Position in Christ is given freely ([[Eph 2:6]]), but it is lived in only where Christ dwells in us and we dwell in Him. Without both, a believer knows the doctrine of the heavenly seat while living from the floor, with no resting place for the Son of man and no rest for himself. Authority that is seated is authority that is at rest, because the one who sits has finished striving ([[Heb 4:10]]).",
+next:"Complete: the fifteen keys now form one chain.",
+ab:["The thief steals, kills and destroys ([[John 10:10]]), but he cannot reach the one who dwells in the secret place of the Most High ([[Ps 91:1]]; [[Ps 91:10]]). Abundance is the fruit of dwelling: “I sat down under his shadow with great delight, and his fruit was sweet” ([[Song 2:3]]), and “Abide in me… ye shall ask what ye will” ([[John 15:7]]). A believer who has the seat in doctrine but not in dwelling has life but still strives for what is already his.","Lord, make Your home in me and make the Most High my dwelling place. Seat me with Christ in the abundance You have given ([[John 10:10]]; [[Ps 91:9]]; [[Eph 2:6]])."],
+pr:[["Dwell","I make the Most High my habitation ([[Ps 91:9]]). I dwell in the secret place and abide under the shadow of the Almighty ([[Ps 91:1]])."],["Home","Lord Jesus, make Your home in me, the hope of glory ([[Col 1:27]]). Let the Son of man lay His head in me and find rest ([[Luke 9:58]]; [[Ps 132:13-14]])."],["Sit","I am raised and seated with Christ in heavenly places ([[Eph 2:6]]). I set my mind on things above ([[Col 3:1-3]]) and rest from my own works ([[Heb 4:10]])."],["Reign","I overcome, and I sit with You on Your throne ([[Rev 3:21]]). I rule from rest, with Your enemies as Your footstool ([[Ps 110:1]])."]]}
 ];
 const q=s=>root.querySelector(s);
 const lk=s=>s.replace(/\[\[(.+?)\]\]/g,(m,r)=>`<button class="lk-ref${S[r]?'':' lk-n'}" data-r="${r}">${r}</button>${S[r]?`<span class="lk-vt">“${S[r]}”</span>`:''}`);
@@ -3476,28 +3600,61 @@ let done={};try{done=JSON.parse(localStorage.getItem("kcb.lack")||"{}")}catch(e)
 const save=()=>{try{localStorage.setItem("kcb.lack",JSON.stringify(done))}catch(e){}};
 q('#lk-intro').innerHTML=lk(`<section class="lk-t"><h2>Dominion is an inheritance</h2><p class="lk-tag">Given, lost, taken back, inherited.</p>
 <div class="lk-stages"><div><b>Given</b>God made man in His image to rule ([[Gen 1:26]]; [[Ps 8:6]]).</div><div><b>Lost</b>Adam yielded rule, and the devil claimed “it is delivered unto me” ([[Luke 4:6]]).</div><div><b>Taken back</b>Christ triumphed over the powers ([[Col 2:15]]) and has “all power” ([[Matt 28:18]]).</div><div><b>Inherited</b>We are sons and joint-heirs ([[Rom 8:17]]; [[Gal 4:7]]).</div></div>
-<p>An inheritance has three marks. It is <b>received by sonship</b> and not earned ([[Gal 4:7]]). It is <b>kept by relationship</b> with the Father and not only claimed by name. And it is <b>possessed by faith</b>, since heirs must walk into it, as Israel took the land step by step (Josh 1:3). It is “incorruptible, undefiled, and fadeth not away” ([[1 Pet 1:4]]), but a minor heir lives like a servant until he matures (Gal 4:1-2). The twelve keys below are how heirs mature into rulers: we are seated with Christ ([[Eph 2:6]]) and reign in life by grace ([[Rom 5:17]]).</p>
+<p>An inheritance has three marks. It is <b>received by sonship</b> and not earned ([[Gal 4:7]]). It is <b>kept by relationship</b> with the Father and not only claimed by name. And it is <b>possessed by faith</b>, since heirs must walk into it, as Israel took the land step by step (Josh 1:3). It is “incorruptible, undefiled, and fadeth not away” ([[1 Pet 1:4]]), but a minor heir lives like a servant until he matures (Gal 4:1-2). The fifteen keys below are how heirs mature into rulers: we are seated with Christ ([[Eph 2:6]]) and reign in life by grace ([[Rom 5:17]]).</p>
 <p><b>Life versus abundant life.</b> Jesus said, “The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they might have life, and that they might have it more abundantly” ([[John 10:10]]). Believers possess <i>life</i> through the new birth, yet many do not live the <i>abundance</i>, which is dominion in practice. Life without dominion is survival; life with dominion is overflow. Each topic below carries a John 10:10 section and a prayer step for abundance.</p>
 <p><b>The question:</b> If dominion was given and restored, why do believers not walk in it? Because each key is a point of alignment, and where one is missing, authority stays dormant.</p></section>`);
-q('#lk-topics').innerHTML=T.map((x,i)=>`<section class="lk-t" id="lk-k${i}"><h2>${i+1}. ${x.t}</h2><p class="lk-tag">${x.tag}</p>
+q('#lk-topics').innerHTML=T.map((x,i)=>`<section class="lk-t" id="lk-k${i}"><h2>${i+1}. ${x.t}</h2><p class="lk-tag">${x.tag}</p><button class="btn lk-skb" data-sk="${i}">Share this key</button>
 <h3>Definition</h3><p>${lk(x.def)}</p><h3>Objective</h3><p>${lk(x.obj)}</p>
-<h3>Explanation</h3><ul>${x.pts.map(p=>`<li>${lk(p)}</li>`).join("")}</ul>
+<h3>Explanation</h3><ul>${x.pts.map((p,pi)=>`<li>${lk(p)} <button class="lk-sb" data-sk="${i}" data-sp="${pi}" aria-label="Share point ${pi+1} of key ${i+1}">Share</button></li>`).join("")}</ul>
 <h3>Biblical illustrations</h3>${x.ex.map(e=>`<div class="lk-ex"><b>${e[0]}.</b> ${lk(e[1])}</div>`).join("")}
 <div class="lk-link"><b>Why this removes dominion when missing:</b> ${lk(x.link)}</div>
-<div class="lk-ab"><b>John 10:10. Life, but not abundant life:</b> ${lk(x.ab[0])}</div><div class="lk-pray"><h3>Prayer pattern</h3>${x.pr.concat([["Abundance",x.ab[1]]]).map((p,j)=>`<label class="lk-step${done[i+"-"+j]?" lk-done":""}"><input type="checkbox" data-k="${i}-${j}"${done[i+"-"+j]?" checked":""}><span><b>${p[0]}.</b> ${lk(p[1])}</span></label>`).join("")}<button class="btn lk-cp" data-i="${i}">Copy this prayer</button></div>
+<div class="lk-ab"><b>John 10:10. Life, but not abundant life:</b> ${lk(x.ab[0])}</div><div class="lk-pray"><h3>Prayer pattern</h3>${x.pr.concat([["Abundance",x.ab[1]]]).map((p,j)=>`<label class="lk-step${done[i+"-"+j]?" lk-done":""}"><input type="checkbox" data-k="${i}-${j}"${done[i+"-"+j]?" checked":""}><span><b>${p[0]}.</b> ${lk(p[1])}</span></label>`).join("")}<button class="btn lk-cp" data-i="${i}">Copy this prayer</button> <button class="btn lk-spr" data-sk="${i}">Share this prayer</button></div>
 <p class="lk-next">${x.next}${i<T.length-1?` <button class="lk-nb" data-lkn="${i+1}">Go to ${i+2}</button>`:""}</p></section>`).join("");
-q('#lk-final').innerHTML=lk(`<section class="lk-t" id="end"><h2>How the twelve keys work together</h2><p class="lk-tag">Each key is the solution to the gap before it.</p><div class="lk-chain">${["Submit to the throne|Footstool","Serve with authority|Service","Think like the Son|Mind of Christ","Guard the walk|Heel","Stay in the Father’s intent|Will of God","Walk in truth and light|Truth and Light","Release heaven’s help|Angels","Win the verdict|Courts","Keep grace flowing|Mercy and Humility","Make Him at home in you|Home for Christ","Stand where He sends you|Geographical Positioning","Put Christ first|Position and Priority"].map((c,i)=>`<div><button class="lk-nb" data-lkn="${i}">${i+1}</button><span><b>${c.split("|")[1]}:</b> ${c.split("|")[0]}</span></div>`).join("")}</div>
-<p><b>Life and abundant life.</b> Believers who have the life Jesus gave, but not the abundance He promised ([[John 10:10]]), are believers without dominion. The twelve keys are how the thief’s theft is reversed and the abundance is walked in.</p><p><b>Conclusion.</b> Dominion was given ([[Gen 1:26]]), stolen ([[Luke 4:6]]), won back ([[Col 2:15]]) and handed to heirs ([[Rom 8:17]]). The believer who bows, serves, thinks as Christ thinks, walks in peace, follows the will of God, lives in truth and light, partners with angels, stands in the courts, clothes himself in mercy and humility, makes his life a home for Christ, stands where God has placed him and puts Christ first, will walk in the authority that is already his.</p></section>`);
-q('#lk-bar').innerHTML=`<button class="btn" id="lk-tAll">Show all verses</button><button class="btn" id="lk-fs">A+</button>`+T.map((x,i)=>`<button class="btn lk-num" data-lkn="${i}" title="${x.t}" aria-label="Key ${i+1}: ${x.t}">${i+1}</button>`).join('');
+q('#lk-final').innerHTML=lk(`<section class="lk-t" id="end"><h2>How the fifteen keys work together</h2><p class="lk-tag">Each key is the solution to the gap before it.</p><div class="lk-chain">${["Submit to the throne|Footstool","Serve with authority|Service","Think like the Son|Mind of Christ","Guard the walk|Heel","Stay in the Father’s intent|Will of God","Walk in truth and light|Truth and Light","Release heaven’s help|Angels","Win the verdict|Courts","Keep grace flowing|Mercy and Humility","Make Him at home in you|Home for Christ","Stand where He sends you|Geographical Positioning","Put Christ first|Position and Priority","Pray in the Spirit without ceasing|Fervent Prayer","Offer your body on the altar|Living Sacrifice","Dwell in Him and sit with Him|Seated with Christ"].map((c,i)=>`<div><button class="lk-nb" data-lkn="${i}">${i+1}</button><span><b>${c.split("|")[1]}:</b> ${c.split("|")[0]}</span></div>`).join("")}</div>
+<p><b>Life and abundant life.</b> Believers who have the life Jesus gave, but not the abundance He promised ([[John 10:10]]), are believers without dominion. The fifteen keys are how the thief’s theft is reversed and the abundance is walked in.</p><p><b>Conclusion.</b> Dominion was given ([[Gen 1:26]]), stolen ([[Luke 4:6]]), won back ([[Col 2:15]]) and handed to heirs ([[Rom 8:17]]). The believer who bows, serves, thinks as Christ thinks, walks in peace, follows the will of God, lives in truth and light, partners with angels, stands in the courts, clothes himself in mercy and humility, makes his life a home for Christ, stands where God has placed him, puts Christ first, prays in the Spirit without ceasing, offers his body as a living sacrifice and sits with Christ in the dwelling place of the Most High, will walk in the authority that is already his.</p></section>`);
+q('#lk-bar').innerHTML=`<button class="btn" id="lk-tAll">Show all verses</button><button class="btn" id="lk-fs">A+</button><button class="btn" id="lk-ss">Share study</button>`+T.map((x,i)=>`<button class="btn lk-num" data-lkn="${i}" title="${x.t}" aria-label="Key ${i+1}: ${x.t}">${i+1}</button>`).join('');
 const prog=()=>{const n=Object.values(done).filter(Boolean).length;q('#lk-pg').style.width=(n/(T.length*5)*100)+"%"};prog();
 let fs=17;const M=document.getElementById('lk-m');
 const closeM=()=>M.classList.remove('o');
+
+const plain=h=>h.replace(/<[^>]+>/g,'').replace(/\[\[(.+?)\]\]/g,'$1');
+const refsOf=h=>[...new Set([...h.matchAll(/\[\[(.+?)\]\]/g)].map(m=>m[1]))];
+const vtxt=rs=>rs.filter(r=>S[r]).map(r=>r+': “'+S[r]+'”').join('\n');
+const shareUrl=()=>/^https?:$/.test(location.protocol)?location.href.split('#')[0]+'#lack':'';
+const SIG='— Kingdom Capacity Blueprint · Why believers lack dominion';
+const prLines=x=>x.pr.concat([['Abundance',x.ab[1]]]).map((p,j)=>(j+1)+'. '+p[0]+': '+plain(p[1]));
+const keyText=i=>{const x=T[i],o=['Key '+(i+1)+': '+x.t,x.tag,'','Definition: '+plain(x.def),'','Objective: '+plain(x.obj),'','Explanation:'];
+x.pts.forEach((p,j)=>o.push((j+1)+'. '+plain(p)));o.push('','Biblical illustrations:');x.ex.forEach(e=>o.push('• '+e[0]+': '+plain(e[1])));
+o.push('','Why this removes dominion when missing: '+plain(x.link),'','John 10:10. Life, but not abundant life: '+plain(x.ab[0]),'','Prayer pattern:');return o.concat(prLines(x)).join('\n')};
+const pointText=(i,j)=>{const x=T[i],p=x.pts[j],v=vtxt(refsOf(p));return 'Key '+(i+1)+': '+x.t+'\n'+plain(p)+(v?'\n\nScripture (KJV):\n'+v:'')};
+const prayerText=i=>{const x=T[i];return 'Key '+(i+1)+': '+x.t+' — prayer pattern\n'+prLines(x).join('\n')};
+const studyText=()=>'Why Believers Do Not Walk in Dominion: '+T.length+' keys\n\n'+T.map((x,i)=>(i+1)+'. '+x.t+': '+x.tag).join('\n');
+const SH=document.createElement('div');SH.id='lk-sh';SH.setAttribute('role','dialog');SH.setAttribute('aria-modal','true');SH.setAttribute('aria-label','Share');
+SH.innerHTML='<div><b id="lk-sht">Share</b><textarea id="lk-shx" readonly rows="8" aria-label="Text to share"></textarea><div class="lk-shb"><button class="btn" data-sh="native" hidden>Share…</button><a class="btn" data-sh="wa" target="_blank" rel="noopener">WhatsApp</a><a class="btn" data-sh="tg" target="_blank" rel="noopener">Telegram</a><a class="btn" data-sh="em">Email</a><button class="btn" data-sh="cp">Copy</button><button class="btn" data-sh="x">Close</button></div></div>';
+document.body.appendChild(SH);
+const shq=s=>SH.querySelector(s);let shTitle='',shFull='';
+const openShare=(title,text)=>{const url=shareUrl();shTitle=title;shFull=text+'\n\n'+SIG+(url?'\n'+url:'');shq('#lk-sht').textContent=title;shq('#lk-shx').value=shFull;const e=encodeURIComponent;
+shq('[data-sh=wa]').href='https://wa.me/?text='+e(shFull);shq('[data-sh=tg]').href='https://t.me/share/url?url='+e(url||' ')+'&text='+e(shFull);
+shq('[data-sh=em]').href='mailto:?subject='+e(title)+'&body='+e(shFull.length>1800?shFull.slice(0,1800)+'\n…(use Copy for the full text)':shFull);
+shq('[data-sh=native]').hidden=!navigator.share;shq('[data-sh=cp]').textContent='Copy';SH.classList.add('o');shq('[data-sh=cp]').focus()};
+const closeSh=()=>SH.classList.remove('o');
+SH.addEventListener('click',e=>{if(e.target===SH){closeSh();return}const b=e.target.closest('[data-sh]');if(!b)return;const a=b.dataset.sh;
+if(a==='x')closeSh();
+else if(a==='native'){try{navigator.share({title:shTitle,text:shFull}).catch(()=>{})}catch(er){}}
+else if(a==='cp'){const ta=shq('#lk-shx');const done=()=>{b.textContent='Copied'};
+try{navigator.clipboard.writeText(shFull).then(done,()=>{ta.select();try{document.execCommand('copy');done()}catch(er){b.textContent='Select and copy'}})}catch(er){ta.select();try{document.execCommand('copy');done()}catch(e2){b.textContent='Select and copy'}}}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSh()});
+root.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
+if(t.classList.contains('lk-sb'))openShare('Key '+(+t.dataset.sk+1)+', point '+(+t.dataset.sp+1),pointText(+t.dataset.sk,+t.dataset.sp));
+else if(t.classList.contains('lk-skb'))openShare('Key '+(+t.dataset.sk+1)+': '+T[+t.dataset.sk].t,keyText(+t.dataset.sk));
+else if(t.classList.contains('lk-spr'))openShare('Prayer: '+T[+t.dataset.sk].t,prayerText(+t.dataset.sk));
+else if(t.id==='lk-ss')openShare('Why believers lack dominion',studyText())});
 root.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
 if(t.classList.contains('lk-ref')){const r=t.dataset.r;document.getElementById('lk-mr').textContent=r;document.getElementById('lk-mt').textContent=S[r]?"“"+S[r]+"”":"Open this passage in your Bible to read it in full.";M.classList.add('o');document.getElementById('lk-mc').focus()}
 else if(t.id==='lk-tAll'){root.classList.toggle('lk-all');const on=root.classList.contains('lk-all');t.setAttribute('aria-pressed',String(on));t.textContent=on?"Hide verses":"Show all verses"}
 else if(t.id==='lk-fs'){fs=fs>=23?17:fs+2;root.style.setProperty('--lk-fs',fs+'px')}
 else if(t.dataset.lkn!==undefined){const n=+t.dataset.lkn;const el=document.getElementById('lk-k'+n);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})}
-else if(t.classList.contains('lk-cp')){const x=T[t.dataset.i],tx=x.t+" prayer\n"+x.pr.concat([["Abundance",x.ab[1]]]).map((p,j)=>(j+1)+". "+p[0]+": "+p[1].replace(/\[\[(.+?)\]\]/g,"($1)")).join("\n");
+else if(t.classList.contains('lk-cp')){const x=T[t.dataset.i],tx=x.t+" prayer\n"+x.pr.concat([["Abundance",x.ab[1]]]).map((p,j)=>(j+1)+". "+p[0]+": "+p[1].replace(/\[\[(.+?)\]\]/g,"$1")).join("\n");
 try{navigator.clipboard.writeText(tx).then(()=>{t.textContent="Copied"},()=>{t.textContent="Copy not available"})}catch(er){t.textContent="Copy not available"}}});
 root.addEventListener('change',e=>{const c=e.target;if(c.dataset&&c.dataset.k){done[c.dataset.k]=c.checked;c.closest('.lk-step').classList.toggle('lk-done',c.checked);save();prog()}});
 M.addEventListener('click',e=>{if(e.target===M||e.target.id==='lk-mc')closeM()});
@@ -3506,6 +3663,369 @@ const rb=document.getElementById('lk-rel');if(rb)rb.addEventListener('click',()=
 const i=NAV.findIndex(n=>n.id==='dominion');
 NAV.splice(i>=0?i+1:NAV.length,0,{id:'lack',label:'Why believers lack dominion',short:'Lack',d:'M10 14a4 4 0 0 1 0-6l2-2a4 4 0 0 1 6 6l-1 1 M14 10a4 4 0 0 1 0 6l-2 2a4 4 0 0 1-6-6l1-1'});
 buildNav();go(location.hash.slice(1)||'engine',{silent:true});
+})();
+</script>
+<!-- Paste just before </body>. REMOVE the earlier six-sheets-addon block if you added it. Adds keys 16-21 to the "Why believers lack dominion" tab. -->
+<script>
+(function(){
+const V={
+"Revelation 12:11":"And they overcame him by the blood of the Lamb, and by the word of their testimony; and they loved not their lives unto the death.",
+"Hebrews 9:14":"How much more shall the blood of Christ, who through the eternal Spirit offered himself without spot to God, purge your conscience from dead works to serve the living God?",
+"Hebrews 10:19":"Having therefore, brethren, boldness to enter into the holiest by the blood of Jesus,",
+"Ephesians 1:7":"In whom we have redemption through his blood, the forgiveness of sins, according to the riches of his grace;",
+"Romans 5:9":"Much more then, being now justified by his blood, we shall be saved from wrath through him.",
+"Exodus 12:13":"And the blood shall be to you for a token upon the houses where ye are: and when I see the blood, I will pass over you, and the plague shall not be upon you, to destroy you, when I smite the land of Egypt.",
+"Leviticus 17:11":"For the life of the flesh is in the blood: and I have given it to you upon the altar to make an atonement for your souls: for it is the blood that maketh an atonement for the soul.",
+"Hebrews 10:14":"For by one offering he hath perfected for ever them that are sanctified.",
+"John 19:30":"When Jesus therefore had received the vinegar, he said, It is finished: and he bowed his head, and gave up the ghost.",
+"Matthew 26:28":"For this is my blood of the new testament, which is shed for many for the remission of sins.",
+"Philippians 2:9-11":"Wherefore God also hath highly exalted him, and given him a name which is above every name: That at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth; And that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father.",
+"John 14:13-14":"And whatsoever ye shall ask in my name, that will I do, that the Father may be glorified in the Son. If ye shall ask any thing in my name, I will do it.",
+"John 16:23-24":"And in that day ye shall ask me nothing. Verily, verily, I say unto you, Whatsoever ye shall ask the Father in my name, he will give it you. Hitherto have ye asked nothing in my name: ask, and ye shall receive, that your joy may be full.",
+"Acts 3:6":"Then Peter said, Silver and gold have I none; but such as I have give I thee: In the name of Jesus Christ of Nazareth rise up and walk.",
+"Acts 4:12":"Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.",
+"Mark 16:17-18":"And these signs shall follow them that believe; In my name shall they cast out devils; they shall speak with new tongues; They shall take up serpents; and if they drink any deadly thing, it shall not hurt them; they shall lay hands on the sick, and they shall recover.",
+"Proverbs 18:10":"The name of the LORD is a strong tower: the righteous runneth into it, and is safe.",
+"Acts 19:15":"And the evil spirit answered and said, Jesus I know, and Paul I know; but who are ye?",
+"Romans 10:13":"For whosoever shall call upon the name of the Lord shall be saved.",
+"Matthew 28:18":"And Jesus came and spake unto them, saying, All power is given unto me in heaven and in earth.",
+"1 John 5:14":"And this is the confidence that we have in him, that, if we ask any thing according to his will, he heareth us:",
+"1 Corinthians 14:1":"Follow after charity, and desire spiritual gifts, but rather that ye may prophesy.",
+"1 Corinthians 12:10":"To another the working of miracles; to another prophecy; to another discerning of spirits; to another divers kinds of tongues; to another the interpretation of tongues:",
+"1 Corinthians 14:2":"For he that speaketh in an unknown tongue speaketh not unto men, but unto God: for no man understandeth him; howbeit in the spirit he speaketh mysteries.",
+"1 Corinthians 14:14-15":"For if I pray in an unknown tongue, my spirit prayeth, but my understanding is unfruitful. What is it then? I will pray with the spirit, and I will pray with the understanding also: I will sing with the spirit, and I will sing with the understanding also.",
+"Acts 2:4":"And they were all filled with the Holy Ghost, and began to speak with other tongues, as the Spirit gave them utterance.",
+"Jude 1:20":"But ye, beloved, building up yourselves on your most holy faith, praying in the Holy Ghost,",
+"Romans 8:26":"Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered.",
+"2 Timothy 1:6":"Wherefore I put thee in remembrance that thou stir up the gift of God, which is in thee by the putting on of my hands.",
+"Luke 11:13":"If ye then, being evil, know how to give good gifts unto your children: how much more shall your heavenly Father give the Holy Spirit to them that ask him?",
+"1 Corinthians 14:40":"Let all things be done decently and in order.",
+"John 14:16-17":"And I will pray the Father, and he shall give you another Comforter, that he may abide with you for ever; Even the Spirit of truth; whom the world cannot receive, because it seeth him not, neither knoweth him: but ye know him; for he dwelleth with you, and shall be in you.",
+"1 Corinthians 13:1":"Though I speak with the tongues of men and of angels, and have not charity, I am become as sounding brass, or a tinkling cymbal.",
+"Matthew 7:22-23":"Many will say to me in that day, Lord, Lord, have we not prophesied in thy name? and in thy name have cast out devils? and in thy name done many wonderful works? And then will I profess unto them, I never knew you: depart from me, ye that work iniquity.",
+"Luke 10:20":"Notwithstanding in this rejoice not, that the spirits are subject unto you; but rather rejoice, because your names are written in heaven.",
+"Ephesians 4:30":"And grieve not the holy Spirit of God, whereby ye are sealed unto the day of redemption.",
+"1 Thessalonians 5:19":"Quench not the Spirit.",
+"Galatians 5:25":"If we live in the Spirit, let us also walk in the Spirit.",
+"John 16:14":"He shall glorify me: for he shall receive of mine, and shall shew it unto you.",
+"John 5:39-40":"Search the scriptures; for in them ye think ye have eternal life: and they are they which testify of me. And ye will not come to me, that ye might have life.",
+"Philippians 3:10":"That I may know him, and the power of his resurrection, and the fellowship of his sufferings, being made conformable unto his death;",
+"Revelation 1:18":"I am he that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death.",
+"John 14:6":"Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.",
+"Matthew 28:20":"Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.",
+"Colossians 1:27":"To whom God would make known what is the riches of the glory of this mystery among the Gentiles: which is Christ in you, the hope of glory:",
+"Ephesians 3:17":"That Christ may dwell in your hearts by faith; that ye, being rooted and grounded in love,",
+"Revelation 3:20":"Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.",
+"John 14:23":"Jesus answered and said unto him, If a man love me, he will keep my words: and my Father will love him, and we will come unto him, and make our abode with him.",
+"Psalm 42:1-2":"As the hart panteth after the water brooks, so panteth my soul after thee, O God. My soul thirsteth for God, for the living God: when shall I come and appear before God?",
+"Psalm 63:1":"O God, thou art my God; early will I seek thee: my soul thirsteth for thee, my flesh longeth for thee in a dry and thirsty land, where no water is;",
+"Matthew 5:6":"Blessed are they which do hunger and thirst after righteousness: for they shall be filled.",
+"Isaiah 55:1":"Ho, every one that thirsteth, come ye to the waters, and he that hath no money; come ye, buy, and eat; yea, come, buy wine and milk without money and without price.",
+"John 7:37-39":"In the last day, that great day of the feast, Jesus stood and cried, saying, If any man thirst, let him come unto me, and drink. He that believeth on me, as the scripture hath said, out of his belly shall flow rivers of living water. (But this spake he of the Spirit, which they that believe on him should receive: for the Holy Ghost was not yet given; because that Jesus was not yet glorified.)",
+"Jeremiah 29:13":"And ye shall seek me, and find me, when ye shall search for me with all your heart.",
+"Psalm 27:4":"One thing have I desired of the LORD, that will I seek after; that I may dwell in the house of the LORD all the days of my life, to behold the beauty of the LORD, and to enquire in his temple.",
+"Revelation 22:17":"And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely.",
+"Hebrews 11:6":"But without faith it is impossible to please him: for he that cometh to God must believe that he is, and that he is a rewarder of them that diligently seek him.",
+"Ephesians 2:18":"For through him we both have access by one Spirit unto the Father."
+};
+Object.keys(V).forEach(k=>{if(!SCR[k])SCR[k]=V[k]});
+
+const KB=[
+{id:'blood',t:'Blood of Jesus',s:'Blood',d:'M12 3c3 5 6 8 6 11a6 6 0 0 1-12 0c0-3 3-6 6-11z',
+ title:'Engaging the Blood and walking in the finished work',
+ lead:'The blood is God’s own payment and God’s own sign. Six patterns for meeting it by faith, so that what Christ finished becomes what you live in.',
+ secs:[
+ ['Know what the blood is (revelation)','Life is in the blood, and God gave it on the altar for atonement. In Christ the blood is not a symbol only: it redeems, forgives and cleanses. You cannot engage what you have not understood, so begin by reading and saying these truths aloud.',['Leviticus 17:11','Ephesians 1:7','Matthew 26:28']],
+ ['The Passover pattern: apply it at the door','Israel did not plead their goodness; the blood on the door was the token, and judgment passed over. Pattern: stand under the blood by faith, and name your household, body, work and future as covered. God’s eye rests on the blood, not on your performance.',['Exodus 12:13','Romans 5:9']],
+ ['The conscience pattern: cleansing from dead works','Dead works are efforts to be clean or accepted. The blood purges the conscience so that you serve the living God free of guilt. Pattern: when accusation rises, answer with what the blood has done, then rise and serve.',['Hebrews 9:14','1 John 1:7']],
+ ['The boldness pattern: enter the holiest','Believers enter by the blood, not by merit. Pattern: begin every prayer at the throne with thanksgiving for the blood, and approach without shrinking.',['Hebrews 10:19','Hebrews 4:16']],
+ ['The overcoming pattern: blood, word and surrender','Revelation 12:11 joins three: the blood of the Lamb, the word of their testimony, and not loving life to the death. Pattern: say what the blood did (testimony), stand on the written word, and yield everything to Him.',['Revelation 12:11']],
+ ['Walk in the finished work (rest, not repetition)','“It is finished.” One offering has perfected for ever the sanctified. Pattern: stop re-paying what Christ paid; receive, rest and walk in the light, where the blood keeps cleansing. Guard rail: the blood is not a magic formula. It works by faith in the Person who shed it.',['John 19:30','Hebrews 10:14','1 John 1:7']]],
+ feat:[{ty:'chk',h:'Seven works of the blood: tick each as you pray it',it:[['Redemption: I am bought back','Ephesians 1:7'],['Forgiveness: my sins are remitted','Matthew 26:28'],['Cleansing: my conscience is purged','Hebrews 9:14'],['Justification: I stand righteous','Romans 5:9'],['Access: I enter the holiest','Hebrews 10:19'],['Protection: the Passover token covers me','Exodus 12:13'],['Overcoming: I testify and stand','Revelation 12:11']]}],
+ pts:['Father, I thank You for the blood of Jesus: my redemption and the forgiveness of my sins.','By the blood I am justified and cleansed; I silence every accusation and rise from guilt.','I place my household, body, work and future under the blood, as Israel did on the door.','I enter Your presence boldly by the blood of Jesus.','I overcome by the blood, by my testimony, and by laying down my life to You.','It is finished. I rest in the finished work and walk in the light.'],
+ decree:'I declare: redeemed, cleansed, justified and covered. I walk in the finished work of the blood of Jesus.'},
+
+{id:'jname',t:'Name of Jesus',s:'Name',d:'M5 5h14v10H9l-4 4z',
+ title:'Engaging the Name and making it work',
+ lead:'A name carries the authority of the one who owns it. These patterns show how believers are given the Name, how to use it, and why it works only in relationship.',
+ secs:[
+ ['The Name is delegated authority','God exalted Jesus and gave Him the name above every name; all authority in heaven and earth is His. We do not borrow a word, we act under His commission.',['Philippians 2:9-11','Matthew 28:18']],
+ ['Ask in the Name (praying in His nature and will)','To ask in His name is to ask as His representative, in line with His will, for the glory of the Father. Pattern: state the need, confirm it from Scripture, then ask in the Name with expectation.',['John 14:13-14','John 16:23-24','1 John 5:14']],
+ ['Act in the Name (speak and move)','Peter did not only pray; he spoke and lifted the man: “In the name of Jesus Christ of Nazareth rise up and walk.” Signs follow believers who speak, lay hands and act in the Name. Pattern: pray, then say and do what the Spirit shows.',['Acts 3:6','Mark 16:17-18']],
+ ['Run into the Name (refuge)','The righteous runs into the strong tower. Pattern: when fear or attack comes, call His name first and stay there in thanksgiving before you reason.',['Proverbs 18:10']],
+ ['The Name is for salvation first','No other name saves. Calling on the Name is how every person, including you, begins and continues in Christ.',['Acts 4:12','Romans 10:13']],
+ ['The Name is not a formula','The evil spirit answered: “Jesus I know, and Paul I know; but who are ye?” Authority is recognised where there is relationship and obedience. Pattern: abide in Him, then speak in His name.',['Acts 19:15','John 14:23']]],
+ feat:[{ty:'pick',h:'Name Authority Builder: choose your situation',it:[['Sickness','Mark 16:17-18','In the name of Jesus I speak to this sickness and lay hold of healing for [name], according to Your word.'],['Fear','Proverbs 18:10','I run into the name of the LORD, my strong tower. Fear, you have no place; I am safe.'],['Provision','John 16:23-24','Father, in the name of Jesus I ask for provision for [need], that my joy may be full and You be glorified.'],['Bondage','Philippians 2:9-11','At the name of Jesus every knee must bow. I break this bondage in His name and declare Jesus Lord over it.'],['Direction','1 John 5:14','Father, I ask according to Your will, in Jesus’ name: show me the next step and close every wrong door.'],['Salvation','Romans 10:13','In the name of Jesus I call on the Lord for [name] to be saved, and I thank You that whoever calls is saved.']]}],
+ pts:['Lord Jesus, I honour the name above every name.','I ask in Your name, according to Your will, for the glory of the Father.','I act and speak in Your name where You have sent me.','I run into Your name as my strong tower.','I abide in You, so that my use of Your name is rooted in relationship.'],
+ decree:'In the name of Jesus every knee bows and every tongue confesses that He is Lord. I walk under His name and His authority.'},
+
+{id:'gifts',t:'Gifts of the Spirit',s:'Gifts',d:'M4 10h16v10H4z M12 10v10 M4 10l4-5 4 5 4-5 4 5',
+ title:'Engaging the gifts of the Spirit for manifest results',
+ lead:'The gifts are given to profit others and to power prayer. Patterns for desiring, receiving, stirring up and practising them, including diverse tongues, in love and order.',
+ secs:[
+ ['Desire them, with love as the road','“Follow after charity, and desire spiritual gifts.” Love is the way, desire is the motion. Do not wait to feel ready; ask.',['1 Corinthians 14:1','1 Corinthians 12:4-7']],
+ ['Ask and receive','Your Father gives the Holy Spirit to those who ask. At Pentecost they were filled and spoke as the Spirit gave utterance: the Spirit gives the words, you give the voice.',['Luke 11:13','Acts 2:4']],
+ ['Tongues as a prayer language','Tongues in prayer speak to God and mysteries in the spirit. The Spirit helps when we do not know how to pray. Pattern: pray in the Spirit daily, then pray with understanding, then listen (see the timer below).',['1 Corinthians 14:2','Romans 8:26','1 Corinthians 14:14-15','Jude 1:20']],
+ ['Diverse kinds of tongues and interpretation','The list includes diverse kinds of tongues and the interpretation of tongues. In a gathering, a tongue is followed by interpretation so that all are edified. Pattern: yield, speak, and let someone interpret.',['1 Corinthians 12:10','1 Corinthians 14:40']],
+ ['Stir up the gift','Gifts can lie unused. Pattern: set a daily time, act on small promptings, and have leaders lay on hands and confirm.',['2 Timothy 1:6']],
+ ['Results come with order and love','The manifestation is for profit. Test results by fruit and by whether Jesus is glorified. Note: traditions differ on tongues; this study follows the Pentecostal-charismatic reading, and the verses are shown so you can weigh them.',['1 Corinthians 14:40','John 16:14']]],
+ feat:[{ty:'timer',h:'Prayer-in-the-Spirit timer',it:[5,10,20,30]},{ty:'chk',h:'Nine gifts: practise one this week',it:[['Word of wisdom / knowledge: ask for one insight for someone','1 Corinthians 12:10'],['Faith: act on a promise today','1 Corinthians 12:4-7'],['Healings: pray for one sick person','Mark 16:17-18'],['Miracles: believe for the impossible in prayer','1 Corinthians 12:10'],['Prophecy: speak encouragement','1 Corinthians 14:1'],['Discerning of spirits: test what you sense','1 Corinthians 12:10'],['Diverse tongues: pray in the Spirit','Acts 2:4'],['Interpretation: ask for meaning','1 Corinthians 12:10'],['Stir up: lay hands and pray with a leader','2 Timothy 1:6']]}],
+ pts:['Father, I ask for the Holy Spirit afresh and desire spiritual gifts in love.','Holy Spirit, give me utterance; I yield my tongue and voice.','Help my weakness and pray through me what I do not know to pray.','I stir up the gift in me and step out in small obedience.','Let every gift profit others and glorify Jesus, in order and love.'],
+ decree:'I am filled and led by the Spirit. His gifts manifest through me for the profit of many.'},
+
+{id:'indwell',t:'Indwelling over Gifts',s:'Indwell',d:'M4 11l8-7 8 7v9H4z M10 20v-6h4v6',
+ title:'Contending for the Holy Ghost’s indwelling and intimacy over His gifts',
+ lead:'Gifts are what He gives; the Holy Ghost is who He is. Prioritise the Giver, and the gifts flow with purity and power.',
+ secs:[
+ ['He is a Person who dwells in you','The Comforter abides for ever, dwelling with you and in you. Pattern: greet Him, speak to Him, and treat Him as a Person, not a power source.',['John 14:16-17','2 Corinthians 13:14']],
+ ['Gifts without love are noise','Tongues without love are sounding brass. Gifts are tools of love, not substitutes for it.',['1 Corinthians 13:1','Galatians 5:22-23']],
+ ['Gifts are not proof of relationship','Many will cite prophecy, casting out devils and wonderful works, and hear “I never knew you.” Jesus redirected the joy of power over spirits to names written in heaven.',['Matthew 7:22-23','Luke 10:20']],
+ ['Do not grieve or quench Him','Intimacy is protected by honesty and obedience. Grieving and quenching dull what you hunger for.',['Ephesians 4:30','1 Thessalonians 5:19']],
+ ['Walk and be led, continually','Living in the Spirit means walking in the Spirit, step by step. Pattern: begin the day asking for His leading and end it listening.',['Galatians 5:25','Romans 8:26']],
+ ['Intimacy first, gifts as overflow','The Spirit’s work is to glorify Jesus. Pattern: spend more unhurried time with Him than seeking manifestations, and let gifts flow from communion.',['John 16:14','Philippians 3:10']]],
+ feat:[{ty:'ratio',h:'Priority Ranker: your daily minutes'}],
+ pts:['Holy Spirit, I welcome You as a Person, not only as power.','Let love govern every gift in me.','Forgive me where I grieved or quenched You; restore sweet fellowship.','I will rejoice most that my name is written in heaven.','Lead me step by step; I want You more than Your gifts.'],
+ decree:'The Holy Ghost dwells in me. I prize the Giver above the gifts, and the gifts flow from communion.'},
+
+{id:'christ',t:'Christ over Name and Blood',s:'Christ',d:'M12 3v18 M5 9h14',
+ title:'Contending for Jesus Christ above His Name and His Blood',
+ lead:'The blood and the Name are precious because of the Person. Christ is alive, near through the Holy Spirit, and has found a dwelling place in you.',
+ secs:[
+ ['The Person is the destination','Scripture does not tell you to find life in the Scriptures themselves, but in the One they point to. Blood and Name are instruments; Christ is the end.',['John 5:39-40','John 14:6']],
+ ['He is alive and present','He was dead and is alive for evermore, with the keys. He is with you always, so you speak to a living Lord, not a past event.',['Revelation 1:18','Matthew 28:20']],
+ ['He is reachable through the Holy Spirit','The Spirit takes of Christ and shows Him to you. Access to the Father is through the Son by one Spirit.',['John 16:14','Ephesians 2:18']],
+ ['He has found a dwelling place','Christ in you, the hope of glory. He dwells by faith, and with love and obedience the Father and Son make their abode with you.',['Colossians 1:27','Ephesians 3:17','John 14:23']],
+ ['Pattern: blood opens, Name authorises, Spirit brings, Christ is met','Use the blood to come clean, the Name to act and ask, the Spirit to feel and follow, but always end at Christ Himself: knowing Him and the power of His resurrection.',['Hebrews 10:19','Philippians 3:10']],
+ ['Open the door and sup with Him','He stands knocking. Hospitality to Christ is the heart of dominion.',['Revelation 3:20']]],
+ feat:[{ty:'test',h:'Person-first check: tick what is true today',it:['I talk to Jesus before I use His Name.','I thank Him for the blood, then enjoy Him, not only use it.','I read Scripture to meet Him, not only to find formulas.','I welcome the Spirit to show me Christ.','I give Christ a room in my day, my house and my plans.','I obey what He says, not only what I want.','I would still want Him if no miracle came.']}],
+ pts:['Lord Jesus, I come to You, not only to what You give.','Thank You for the blood and the Name; now let me know You.','Holy Spirit, show me Christ and take me to the Father.','Christ, make Your home in me; I open the door and sup with You.'],
+ decree:'Christ is alive and at home in me. I use the blood and the Name as He intends, and I seek Him first.'},
+
+{id:'hunger',t:'Hunger and Thirst for God',s:'Hunger',d:'M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z',
+ title:'Hunger and thirst for God Almighty',
+ lead:'Appetite for God is the engine behind every other key. He gives Himself freely to those who are thirsty, through the Holy Ghost and His Son.',
+ secs:[
+ ['Thirst is a blessing','The soul that pants for the living God is not weak but awake. Those who hunger are promised to be filled.',['Psalm 42:1-2','Matthew 5:6']],
+ ['Seek early and with all your heart','Early seeking gives God the best of the day, and wholehearted seeking is the condition of finding.',['Psalm 63:1','Jeremiah 29:13']],
+ ['One thing','Desire gathers into one passion: to dwell in His presence and behold His beauty.',['Psalm 27:4']],
+ ['Come and drink: the Spirit as rivers','Jesus cried: let the thirsty come and drink, and from them rivers of living water, which is the Spirit, will flow. The invitation is open and free.',['John 7:37-39','Isaiah 55:1','Revelation 22:17']],
+ ['Access through the Son by the Spirit','You approach the Father through Jesus, by one Spirit. Ask for more: the Father gives the Holy Spirit to those who ask.',['Ephesians 2:18','Luke 11:13']],
+ ['Faith, diligence and appetite','To come to God one must believe He is and rewards those who diligently seek Him. If you are fasting, do it wisely and with medical care where needed.',['Hebrews 11:6']]],
+ feat:[{ty:'hunger',h:'Hunger Meter: how thirsty are you today?'},{ty:'chk',h:'Seven days of seeking: tick each day',it:[['Day 1: Early seeking, 20 minutes before any screen','Psalm 63:1'],['Day 2: Read John 7 and ask for living water','John 7:37-39'],['Day 3: One thing: sit with Him in silence','Psalm 27:4'],['Day 4: Pray in the Spirit and listen','Romans 8:26'],['Day 5: Seek with all my heart; give up one distraction','Jeremiah 29:13'],['Day 6: Worship until I sense His nearness','Psalm 42:1-2'],['Day 7: Thank Him and ask for more','Luke 11:13']]}],
+ pts:['God Almighty, my soul thirsts for You.','Fill me, Holy Ghost, with rivers of living water.','Jesus, I come through You to the Father.','Give me one desire: to dwell with You and behold Your beauty.','Increase my hunger and let me never be satisfied with less than You.'],
+ decree:'I hunger and thirst, and I shall be filled. God is mine and I am His.'}
+];
+
+/* ---------- state & style ---------- */
+let S={};try{S=JSON.parse(store.get('kc6')||'{}')||{}}catch(e){S={}}
+const sv=()=>store.set('kc6',JSON.stringify(S));
+const st=document.createElement('style');st.textContent=`
+.rail{overflow-y:auto}
+.k6path{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;align-items:center}
+.k6path button{border:1px solid var(--line);background:none;padding:6px 12px;font-weight:650;font-size:13px}
+.k6path button[aria-current=true]{background:var(--c);color:var(--ink);border-color:var(--c)}
+.k6path .sm{color:var(--dim);font-size:13px}
+.k6tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.k6f{margin:0 0 18px}
+.k6bar{height:8px;border:1px solid var(--line);margin:6px 0 10px;overflow:hidden}.k6bar i{display:block;height:100%;background:var(--a);transition:width .3s}
+.k6c{display:flex;gap:10px;align-items:flex-start;margin:8px 0;cursor:pointer;font-size:14.5px}
+.k6c input{width:18px;height:18px;margin-top:3px;accent-color:var(--c);flex:none}
+.k6c small{display:block;color:var(--dim)}
+.k6time{font:700 clamp(36px,8vw,56px) var(--sans);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.k6out{border-left:3px solid var(--a);padding-left:12px;margin-top:12px}
+.k6f input[type=range]{width:100%;accent-color:var(--c);height:28px}
+@media print{.k6path,.k6tools{display:none!important}.k6f{break-inside:avoid}}`;
+document.head.appendChild(st);
+
+const main=document.getElementById('main'),foot=main.querySelector('.foot');
+const lines=a=>a.map(r=>`<p class="k6out" style="margin:8px 0"><b>${r}</b></p>`).join('');
+function feat(k,f,fi){
+ const fid=k.id+fi;let h=`<div class="panel k6f" id="f-${fid}"><h3>${f.h}</h3>`;
+ if(f.ty==='chk'||f.ty==='test'){
+  const it=f.it.map(x=>typeof x==='string'?[x,null]:x);
+  const n=it.filter((x,i)=>S[fid+'-'+i]).length;
+  h+=`<div class="k6bar"><i style="width:${n/it.length*100}%"></i></div><p class="barnote"><b class="k6n">${n}</b> of ${it.length} done</p>`+it.map((x,i)=>`<label class="k6c"><input type="checkbox" data-k6c="${fid}-${i}" data-n="${it.length}" data-f="${fid}"${S[fid+'-'+i]?' checked':''}><span>${x[0]}${x[1]?`<small>${x[1]}</small>`:''}</span></label>`).join('');
+  if(f.ty==='test')h+=`<p class="k6out k6v" data-v="${fid}">${testMsg(n,it.length)}</p>`;
+ }else if(f.ty==='pick'){
+  h+=`<div class="k6path">${f.it.map((x,i)=>`<button class="btn" data-k6="pick" data-f="${fid}" data-i="${i}" data-k="${k.id}">${x[0]}</button>`).join('')}</div><div id="o-${fid}"><p class="barnote">Choose a situation to build a prayer in the Name.</p></div>`;
+ }else if(f.ty==='timer'){
+  h+=`<div class="k6time" id="k6t">00:00</div><p class="barnote" id="k6ph">Pick a length, then start. Flow: welcome Him, pray in the Spirit, be still, then pray with understanding.</p><div class="k6path">${f.it.map(m=>`<button class="btn" data-k6="tm" data-m="${m}">${m} min</button>`).join('')}<button class="btn" data-k6="tmstop">Stop</button></div>`;
+ }else if(f.ty==='ratio'){
+  h+=`<label>Intimacy with the Spirit (worship, silence, Word): <b id="k6a">${S.ra==null?30:S.ra}</b> min<input type="range" min="0" max="180" value="${S.ra==null?30:S.ra}" data-k6r="ra"></label><label>Seeking gifts and manifestations: <b id="k6b">${S.rb==null?20:S.rb}</b> min<input type="range" min="0" max="180" value="${S.rb==null?20:S.rb}" data-k6r="rb"></label><p class="k6out" id="k6rm"></p>`;
+ }else if(f.ty==='hunger'){
+  h+=`<label>Hunger level: <b id="k6h">${S.hu==null?50:S.hu}</b> / 100<input type="range" min="0" max="100" value="${S.hu==null?50:S.hu}" data-k6r="hu"></label><p class="k6out" id="k6hm"></p>`;
+ }
+ return h+'</div>';
+}
+function testMsg(n,t){return n>=t-1?'Person-first living: keep using the blood and the Name from His presence.':n>=Math.ceil(t/2)?'Growing. Choose one unticked line and practise it today.':'Start with the first line: speak to Jesus Himself before anything else.'}
+function ratioMsg(){const a=S.ra==null?30:S.ra,b=S.rb==null?20:S.rb;const t=a+b||1;const el=document.getElementById('k6rm');if(el)el.innerHTML=`Intimacy ${Math.round(a/t*100)}% : gifts ${Math.round(b/t*100)}%. `+(a>=b?'Balanced toward the Giver. Keep it unhurried.':'Gifts are getting more of your time than the Giver. Swap 10 minutes of seeking for silence with Him.')+' (Luke 10:20; 1 Corinthians 13:1)'}
+function hungerMsg(){const h=S.hu==null?50:S.hu,el=document.getElementById('k6hm');if(!el)return;const m=h<25?['Dry','Ask Him for thirst (Psalm 63:1). Start with 10 minutes tomorrow morning.']:h<50?['Stirring','Read John 7:37-39 aloud and ask for the Spirit (Luke 11:13).']:h<75?['Hungry','Seek early and give up one distraction this week (Jeremiah 29:13).']:['Thirsty and drinking','Stay at the waters: Psalm 27:4. Share what He is giving.'];el.innerHTML=`<b>${m[0]}.</b> ${m[1]}`}
+
+function text(k){
+ const o=[k.title,k.lead,''];
+ k.secs.forEach((s,i)=>{o.push(`${i+1}. ${s[0]}`,s[1]);s[2].forEach(r=>SCR[r]&&o.push(`${r} (KJV): ${SCR[r]}`));o.push('')});
+ o.push('Prayer points:');k.pts.forEach((p,i)=>o.push(`${i+1}. ${p}`));o.push('',k.decree,'','Kingdom Capacity Blueprint');return o.join('\n');
+}
+function steps(k){return mkSteps({title:k.t,refs:k.secs.flatMap(s=>s[2]).slice(0,3),points:k.pts,decree:k.decree})}
+let tm=null;
+function stopT(){if(tm){clearInterval(tm.iv);tm=null}}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-k6]');if(!b)return;const d=b.dataset,a=d.k6,k=KB.find(x=>x.id===d.id);
+ if(a==='go')go(d.id);
+ else if(a==='pray')startPrayer(steps(k));
+ else if(a==='all'){const all=KB.map(steps);startPrayer({title:'The six-door pathway',steps:all.flatMap((s,i)=>[{kind:KB[i].t,text:KB[i].lead},...s.steps.slice(0,-1)]).concat([{kind:'Amen',text:'Amen. I come to Christ through the blood, in the Name, by the Spirit.',last:true}])})}
+ else if(a==='copy')copyText(text(k),'Sheet copied');
+ else if(a==='share'){const t=text(k);if(navigator.share)navigator.share({title:k.title,text:t}).catch(()=>{});else{window.open('https://wa.me/?text='+encodeURIComponent(t.slice(0,3500)),'_blank','noopener');copyText(t,'Copied for sharing')}}
+ else if(a==='pdf'){const o=document.title;document.title=k.title;toast('Choose “Save as PDF” in the print dialog');setTimeout(()=>{window.print();document.title=o},500)}
+ else if(a==='pick'){const kk=KB.find(x=>x.id===d.k),x=kk.feat.find((f,i)=>kk.id+i===d.f).it[+d.i];document.getElementById('o-'+d.f).innerHTML=`<div class="k6out"><p class="pray-line">${x[2]}</p>${scr(x[1])}<div class="row"><button class="btn primary" data-k6="pickpray" data-f="${d.f}" data-k="${d.k}" data-i="${d.i}">${I.play} Pray this</button></div></div>`}
+ else if(a==='pickpray'){const kk=KB.find(x=>x.id===d.k),x=kk.feat.find((f,i)=>kk.id+i===d.f).it[+d.i];startPrayer(mkSteps({title:'In the Name: '+x[0],refs:[x[1]],points:[x[2]],decree:'Jesus is Lord over this. Amen.'}))}
+ else if(a==='tm'){stopT();let l=+d.m*60,tot=l;const ph=document.getElementById('k6ph'),t=document.getElementById('k6t');const tick=()=>{const m=Math.floor(l/60),s=l%60;t.textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');const p=1-l/tot;ph.textContent=p<.2?'Welcome the Holy Spirit and thank Him.':p<.7?'Pray in the Spirit (Romans 8:26; Jude 1:20).':p<.9?'Be still and listen.':'Pray with understanding and write what you received (1 Corinthians 14:15).';if(l<=0){stopT();toast('Time complete');try{navigator.vibrate&&navigator.vibrate(300)}catch(x){}}l--};tick();tm={iv:setInterval(tick,1000)}}
+ else if(a==='tmstop'){stopT();toast('Stopped')}
+});
+document.addEventListener('change',e=>{const c=e.target;if(!c.dataset||!c.dataset.k6c)return;S[c.dataset.k6c]=c.checked?1:0;sv();const f=c.dataset.f,n=+c.dataset.n,box=document.getElementById('f-'+f);const on=[...box.querySelectorAll('input')].filter(x=>x.checked).length;box.querySelector('.k6bar i').style.width=on/n*100+'%';box.querySelector('.k6n').textContent=on;const v=box.querySelector('.k6v');if(v)v.textContent=testMsg(on,n)});
+document.addEventListener('input',e=>{const r=e.target.dataset&&e.target.dataset.k6r;if(!r)return;S[r]=+e.target.value;sv();const id={ra:'k6a',rb:'k6b',hu:'k6h'}[r];document.getElementById(id).textContent=S[r];ratioMsg();hungerMsg()});
+
+/* ===== Render as keys 16 to 21 inside the "Why believers lack dominion" sheet ===== */
+const LR=document.getElementById('sheet-lack');
+if(LR){
+let dn={};try{dn=JSON.parse(localStorage.getItem('kcb.lack')||'{}')}catch(e){}
+const rcss=document.createElement('style');rcss.textContent=`.k6-ref{font:inherit;font-size:.86em;color:var(--c);background:rgba(242,182,76,.12);border:0;border-radius:4px;padding:1px 7px;cursor:pointer;margin:0 1px}.k6-ref:hover{background:rgba(242,182,76,.22)}#sheet-lack .k6f{font-family:var(--sans)}#sheet-lack .k6tools{margin:6px 0 12px}`;
+document.head.appendChild(rcss);
+const LINK=[
+ 'Believers who treat the blood as history or a slogan keep a guilty conscience, and guilt surrenders ground the blood already won. Dominion is exercised from a cleansed conscience, so the blood must be engaged and rested in.',
+ 'The Name carries authority only when it is used by delegation and relationship. Believers who never ask, act or run in the Name, or who use it as a formula, find it does not work (Acts 19:15).',
+ 'Without the gifts, prayer and ministry stay in the natural. Believers who do not desire, ask for, stir up and practise the Spirit’s gifts leave power on paper.',
+ 'Seeking power without the Giver produces noise and pride. Authority flows through a vessel in fellowship with the Holy Ghost, so intimacy must outrank manifestation.',
+ 'Blood and Name are the way to Christ, not a substitute for Him. A believer who uses the instruments but never meets the living Person has tools without a King.',
+ 'Without hunger, none of the keys are used. The thirsty are filled, and the full do not seek. Appetite for God is what drives every other key.'
+];
+const rf=r=>`<button class="k6-ref" data-r="${r}">${r}</button><span class="lk-vt">“${SCR[r]||''}”</span>`;
+function sec(k,i){const n=15+i;
+ return `<section class="lk-t" id="lk-k${n}"><h2>${n+1}. ${k.t}</h2><p class="lk-tag">${k.lead}</p>
+ <div class="k6tools"><button class="btn" data-k6="pray" data-id="${k.id}">${I.play} Pray this key</button><button class="btn" data-k6="share" data-id="${k.id}">Share</button><button class="btn" data-k6="copy" data-id="${k.id}">${I.copy} Copy</button><button class="btn" data-k6="pdf" data-id="${k.id}">${I.print} Export PDF</button></div>
+ <h3>Patterns, explanation and scriptural proof</h3><ul>${k.secs.map((s,j)=>`<li><b>${j+1}. ${s[0]}.</b> ${s[1]} ${s[2].map(rf).join(' ')}</li>`).join('')}</ul>
+ ${(k.feat||[]).map((f,j)=>feat(k,f,j)).join('')}
+ <div class="lk-link"><b>Why this removes dominion when missing:</b> ${LINK[i]}</div>
+ <div class="lk-pray"><h3>Prayer pattern</h3>${k.pts.map((p,j)=>`<label class="lk-step${dn[n+'-'+j]?' lk-done':''}"><input type="checkbox" data-k="${n}-${j}"${dn[n+'-'+j]?' checked':''}><span>${p}</span></label>`).join('')}<p class="decree">${k.decree}</p></div>
+ <p class="lk-next">${i<5?`<button class="lk-nb" data-lkn="${n+1}">Go to ${n+2}</button>`:'These six keys complete the study.'}</p></section>`}
+document.getElementById('lk-final').insertAdjacentHTML('beforebegin',KB.map(sec).join(''));
+const NUM=s=>s.replace(/fifteen/g,'twenty-one').replace(/Fifteen/g,'Twenty-one');
+['lk-intro','lk-final'].forEach(id=>{const e=document.getElementById(id);e.innerHTML=NUM(e.innerHTML)});
+const hp=LR.querySelector('.sh p');if(hp)hp.textContent=NUM(hp.textContent);
+const ch=LR.querySelector('.lk-chain');
+if(ch)ch.insertAdjacentHTML('beforeend',KB.map((k,i)=>`<div><button class="lk-nb" data-lkn="${15+i}">${16+i}</button><span><b>${k.t}:</b> ${k.lead}</span></div>`).join(''));
+const bar=document.getElementById('lk-bar');
+bar.insertAdjacentHTML('beforeend',KB.map((k,i)=>`<button class="btn lk-num" data-lkn="${15+i}" title="${k.t}" aria-label="Key ${16+i}: ${k.t}">${16+i}</button>`).join('')+`<button class="btn" data-k6="pdfall">Export PDF</button><button class="btn" data-k6="shareall">Share keys 16–21</button>`);
+document.addEventListener('click',e=>{
+ const r=e.target.closest('.k6-ref');
+ if(r){document.getElementById('lk-mr').textContent=r.dataset.r;document.getElementById('lk-mt').textContent=SCR[r.dataset.r]?'“'+SCR[r.dataset.r]+'”':'Open this passage in your Bible.';document.getElementById('lk-m').classList.add('o');return}
+ const b=e.target.closest('[data-k6]');if(!b)return;
+ if(b.dataset.k6==='pdfall'){const o=document.title;document.title='Why Believers Do Not Walk in Dominion';toast('Choose “Save as PDF” in the print dialog');setTimeout(()=>{window.print();document.title=o},500)}
+ else if(b.dataset.k6==='shareall'){const t=KB.map(text).join('\n\n────────\n\n');if(navigator.share)navigator.share({title:'Keys 16 to 21',text:t}).catch(()=>{});else{window.open('https://wa.me/?text='+encodeURIComponent(t.slice(0,3500)),'_blank','noopener');copyText(t,'Copied for sharing')}}
+});
+ratioMsg();hungerMsg();
+}
+})();
+</script>
+<!-- Paste AFTER the lack-keys-16-21 block, just before </body>. Adds key 22 to the "Why believers lack dominion" tab. -->
+<script>
+(function(){
+const LR=document.getElementById('sheet-lack');if(!LR||document.getElementById('lk-k21'))return;
+const V={
+"Ephesians 2:19":"Now therefore ye are no more strangers and foreigners, but fellowcitizens with the saints, and of the household of God;",
+"Philippians 3:20":"For our conversation is in heaven; from whence also we look for the Saviour, the Lord Jesus Christ:",
+"Acts 22:28":"And the chief captain answered, With a great sum obtained I this freedom. And Paul said, But I was free born.",
+"John 3:3":"Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God.",
+"John 3:5":"Jesus answered, Verily, verily, I say unto thee, Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God.",
+"John 1:13":"Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.",
+"Romans 10:9":"That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.",
+"Galatians 3:26":"For ye are all the children of God by faith in Christ Jesus.",
+"Ephesians 1:5":"Having predestinated us unto the adoption of children by Jesus Christ to himself, according to the good pleasure of his will,",
+"1 John 2:13":"I write unto you, fathers, because ye have known him that is from the beginning. I write unto you, young men, because ye have overcome the wicked one. I write unto you, little children, because ye have known the Father.",
+"Galatians 4:1-2":"Now I say, That the heir, as long as he is a child, differeth nothing from a servant, though he be lord of all; But is under tutors and governors until the time appointed of the father.",
+"Galatians 4:3-5":"Even so we, when we were children, were in bondage under the elements of the world: But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law, To redeem them that were under the law, that we might receive the adoption of sons.",
+"Psalm 8:2":"Out of the mouth of babes and sucklings hast thou ordained strength because of thine enemies, that thou mightest still the enemy and the avenger.",
+"Matthew 21:16":"And said unto him, Hearest thou what these say? And Jesus said unto them, Yea; have ye never read, Out of the mouth of babes and sucklings thou hast perfected praise?",
+"Matthew 18:3":"And said, Verily I say unto you, Except ye be converted, and become as little children, ye shall not enter into the kingdom of heaven.",
+"Hebrews 5:12-14":"For when for the time ye ought to be teachers, ye have need that one teach you again which be the first principles of the oracles of God; and are become such as have need of milk, and not of strong meat. For every one that useth milk is unskilful in the word of righteousness: for he is a babe. But strong meat belongeth to them that are of full age, even those who by reason of use have their senses exercised to discern both good and evil.",
+"1 Corinthians 3:1-2":"And I, brethren, could not speak unto you as unto spiritual, but as unto carnal, even as unto babes in Christ. I have fed you with milk, and not with meat: for hitherto ye were not able to bear it, neither yet now are ye able.",
+"Ephesians 4:14":"That we henceforth be no more children, tossed to and fro, and carried about with every wind of doctrine, by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive;",
+"Luke 15:31":"And he said unto him, Son, thou art ever with me, and all that I have is thine.",
+"Hebrews 12:6":"For whom the Lord loveth he chasteneth, and scourgeth every son whom he receiveth.",
+"Exodus 4:22-23":"And thou shalt say unto Pharaoh, Thus saith the LORD, Israel is my son, even my firstborn: And I say unto thee, Let my son go, that he may serve me: and if thou refuse to let him go, behold, I will slay thy son, even thy firstborn.",
+"Luke 12:32":"Fear not, little flock; for it is your Father’s good pleasure to give you the kingdom.",
+"Romans 8:29":"For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren.",
+"Revelation 21:7":"He that overcometh shall inherit all things; and I will be his God, and he shall be my son.",
+"Galatians 3:29":"And if ye be Christ’s, then are ye Abraham’s seed, and heirs according to the promise.",
+"Romans 8:23":"And not only they, but ourselves also, which have the firstfruits of the Spirit, even we ourselves groan within ourselves, waiting for the adoption, to wit, the redemption of our body.",
+"1 John 3:2":"Beloved, now are we the sons of God, and it doth not yet appear what we shall be: but we know that, when he shall appear, we shall be like him; for we shall see him as he is."
+};
+Object.keys(V).forEach(k=>{if(!SCR[k])SCR[k]=V[k]});
+const K={t:'Citizenship and Sonship in the Kingdom of Heaven',
+lead:'A citizen has rights; a son has a Father. God trusts the Kingdom mandate to sons who have grown up into it, and creation is waiting for them.',
+secs:[
+['Meaning: citizenship and sonship are two sides of belonging','Citizenship is legal standing in a kingdom: its protection, laws, rights and duties. Sonship is family: birth, the Father’s name and a place in His house. Paul joins both: no more strangers and foreigners, but fellowcitizens and of the household of God. Our citizenship is in heaven because the Father moved us out of darkness into the kingdom of His Son. A citizen may know the law without knowing the King; a son knows the Father.',['Ephesians 2:19','Philippians 3:20','Colossians 1:13']],
+['How citizenship is attained: by birth, not by purchase','Paul told the Roman captain he was “free born”, while the captain had paid a great sum. Kingdom citizenship works the same way: it cannot be bought or earned, it is received by new birth. Steps: hear the gospel, believe in the heart and confess Jesus as Lord, receive Him, be born of water and of the Spirit, then take your place in the household (a local church family).',['Acts 22:28','John 3:3','John 3:5','John 1:13','Romans 10:9']],
+['Power is given to become sons','“To them gave he power to become the sons of God.” The word “power” here is the right or authority to be sons. It is given, not seized. The Spirit of adoption then bears witness in us and we cry “Abba, Father”. Faith in Christ makes us children, and adoption was the Father’s own good pleasure.',['John 1:12','Romans 8:14','Romans 8:15-16','Galatians 3:26','Ephesians 1:5']],
+['Growth pattern: infant, child, son, heir, co-heir','<b>Infant</b>: newly born, fed milk, dependent. <b>Child</b>: knows the Father, learns under teachers and correction. <b>Son</b>: led by the Spirit, accepts discipline, shares the Father’s interests. <b>Heir</b>: faithful with what he stewards and given responsibility. <b>Co-heir with Christ</b>: shares His mission and suffering and His glory. Every stage is fully a child of God by birth; the stages measure maturity and trust, not worth.',['1 Peter 2:2','1 John 2:13','Romans 8:14','Galatians 4:6-7','Romans 8:17']],
+['Galatians 4 explained: the heir under tutors','The heir, while he is a child, differs nothing from a servant, though he is lord of all. The word used for “child” means an infant or minor, one not yet able to manage the estate. He is under tutors and governors until the time appointed of the father: the Father, not the child, sets the day. When the fullness of time came, the Son redeemed us so that we could receive the adoption of sons, that is, to be placed as grown sons. Then the Spirit of the Son enters our hearts, and we are no more servants but sons, and heirs through Christ.',['Galatians 4:1-2','Galatians 4:3-5','Galatians 4:6-7']],
+['The capacity of infants and children (Psalm 8:2)','God ordained strength out of the mouth of babes and sucklings, because of enemies, to still the enemy and the avenger. Jesus quoted it as “perfected praise”. The capacity of the infant and child is praise, simple faith, testimony and dependence, and this silences the enemy. Jesus also says we must become as little children to enter the kingdom. But babes live on milk; Paul and Hebrews warn against staying carnal babes, tossed by every wind of doctrine, who ought to be teachers. Their strength is praise; they are not yet trusted with administration.',['Psalm 8:2','Matthew 21:16','Matthew 18:3','1 Corinthians 3:1-2','Hebrews 5:12-14','Ephesians 4:14']],
+['Why God trusts only sons with the Kingdom mandate','The mandate is the Father’s business, so it goes to those who share His heart: “all that I have is thine”. Stewards must be found faithful. Sons are led by the Spirit and not by self, and the Father disciplines every son He receives. Sonship exists for service: “Let my son go, that he may serve me.” Jesus Himself increased in wisdom and stature. The Father delights to give the Kingdom, and gives it as sons mature. Trust follows growth, not merit.',['Luke 15:31','Romans 8:14','Hebrews 12:6','Exodus 4:22-23','Luke 12:32','Luke 2:52','1 Corinthians 4:2','Matthew 25:21']],
+['Co-heirs with Christ','Heirs of God and joint-heirs with Christ, if we suffer with Him that we may be glorified together. We are being conformed to the image of the Son, the firstborn among many brethren. The overcomer inherits all things, and God says, “he shall be my son”. In Christ we are Abraham’s seed and heirs by promise.',['Romans 8:17','Romans 8:29','Revelation 21:7','Galatians 3:29']],
+['Waiting for the manifestation of the sons of God','Creation waits with earnest expectation for the manifestation of the sons of God, and we ourselves groan, waiting for the adoption, the redemption of the body. Now we are the sons of God, and it does not yet appear what we shall be. The manifestation is the open display of mature sons carrying the Kingdom mandate. The waiting is active: grow, be led, serve faithfully, until the time appointed of the Father. Guard rail: dominion is service, and no date is given.',['Romans 8:19-21','Romans 8:23','1 John 3:2','Galatians 4:1-2']]],
+pts:['Father, I receive the right to be Your son; I was born of You and I am a citizen of heaven.','Holy Spirit, bear witness that I am a child of God and let me cry “Abba, Father”.','Take me from milk to strong meat; do not let me remain an infant under tutors.','Train me by Your discipline; lead me by Your Spirit as a son.','Let my praise silence the enemy and the avenger, as babes and sucklings do.','Prepare me for the Kingdom mandate and make me faithful as an heir and co-heir with Christ.','Let the sons of God be manifested, and creation be set free.'],
+decree:'I am a citizen of heaven and a son of God. I grow in maturity, and I am trusted with the Kingdom mandate in the Father’s time.'};
+const LINK='Believers who hold citizenship but never grow into sonship remain infants under tutors: legally heirs, yet treated like servants until the time appointed. God cannot hand the Kingdom mandate to someone who still needs milk, so dominion stays held back until sonship matures.';
+const ST=[['Infant','Receive and be fed','Ask for the milk of the Word, join a church family, and thank Him daily.',['I have been born again and received Jesus (John 1:12)','I long for the pure milk of the Word (1 Peter 2:2)']],
+['Child','Learn and be corrected','Submit to teaching and correction; learn to pray to the Father as Abba.',['I know the Father and pray to Him as Abba (1 John 2:13)','I accept teaching and correction from leaders (Galatians 4:2)']],
+['Son','Be led and disciplined','Ask the Spirit to lead each decision; receive discipline without bitterness.',['I am led by the Spirit in my decisions (Romans 8:14)','I accept the Father’s discipline without bitterness (Hebrews 12:6)']],
+['Heir','Be faithful and responsible','Take responsibility for one assignment and be faithful with it.',['I am faithful with what I steward now (1 Corinthians 4:2)','I carry the Father’s interests as mine (Luke 15:31)']],
+['Co-heir','Share the mission and glory','Share Christ’s mission willingly and train others to become sons.',['I share Christ’s mission and its cost willingly (Romans 8:17)','I help others grow into sons (Romans 8:29)']]];
+const CIT=['I have been born again (John 3:3)','I believe and confess Jesus as Lord (Romans 10:9)','I received Him and was given the right to be a son (John 1:12)','The Spirit bears witness that I am a child of God (Romans 8:16)','I belong to a household of faith (Ephesians 2:19)'];
+let S={};try{S=JSON.parse(localStorage.getItem('kc22')||'{}')||{}}catch(e){S={}}
+const sv=()=>{try{localStorage.setItem('kc22',JSON.stringify(S))}catch(e){}};
+let dn={};try{dn=JSON.parse(localStorage.getItem('kcb.lack')||'{}')}catch(e){}
+const css=document.createElement('style');css.textContent='.k22-ref{font:inherit;font-size:.86em;color:var(--c);background:rgba(242,182,76,.12);border:0;border-radius:4px;padding:1px 7px;cursor:pointer;margin:0 1px}.k22-ref:hover{background:rgba(242,182,76,.22)}#lk-k21 .pf22{font-family:var(--sans);margin:16px 0}#lk-k21 .k22c{display:flex;gap:10px;align-items:flex-start;margin:8px 0;cursor:pointer;font-size:14.5px}#lk-k21 .k22c input{width:18px;height:18px;margin-top:3px;accent-color:var(--c);flex:none}.k22lad{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.k22lad span{border:1px solid var(--line);padding:4px 12px;font-size:13px;color:var(--dim)}.k22lad span.on{background:var(--hi,rgba(111,217,180,.14));border-color:var(--a);color:var(--a)}.k22lad span.ed{background:var(--c);border-color:var(--c);color:var(--ink);font-weight:650}.k22bar{height:8px;border:1px solid var(--line);margin:6px 0 10px;overflow:hidden}.k22bar i{display:block;height:100%;background:var(--a)}@media print{#lk-k21 .k22t{display:none!important}}';
+document.head.appendChild(css);
+const rf=r=>`<button class="k22-ref" data-r="${r}">${r}</button><span class="lk-vt">“${SCR[r]||''}”</span>`;
+const stg=()=>{let e=-1;for(let i=0;i<5;i++){const c=(S['s'+i+'0']?1:0)+(S['s'+i+'1']?1:0);if(c<2){e=i;break}}return e};
+function finder(){const e=stg(),m=e<0?'All marks ticked. Keep maturing: train others as sons and stay faithful.':`Your growth edge is <b>${ST[e][0]}</b> (${ST[e][1]}). Next step: ${ST[e][2]}`;
+ return `<div class="panel pf22"><h3>Growth Stage Finder</h3><div class="k22lad">${ST.map((s,i)=>`<span class="${e<0||i<e?'on':''}${i===e?' ed':''}">${s[0]}</span>`).join('')}</div>${ST.map((s,i)=>`<p class="barnote"><b>${s[0]}</b></p>${s[3].map((t,j)=>`<label class="k22c"><input type="checkbox" data-k22c="s${i}${j}"${S['s'+i+j]?' checked':''}><span>${t}</span></label>`).join('')}`).join('')}<p class="lk-ab" id="k22m">${m}</p></div>`}
+function cit(){const n=CIT.filter((x,i)=>S['c'+i]).length;
+ return `<div class="panel pf22"><h3>Citizenship check</h3><div class="k22bar"><i style="width:${n/5*100}%"></i></div><p class="barnote"><b id="k22n">${n}</b> of 5 confirmed</p>${CIT.map((t,i)=>`<label class="k22c"><input type="checkbox" data-k22c="c${i}"${S['c'+i]?' checked':''}><span>${t}</span></label>`).join('')}</div>`}
+const tbl=`<div class="panel pf22"><h3>Stage and capacity at a glance</h3><div class="tblwrap"><table class="ktbl"><thead><tr><th>Stage</th><th>Mark</th><th>Capacity</th><th>Not yet trusted with</th></tr></thead><tbody><tr><td>Infant</td><td>Fed with milk</td><td>Praise that stills the enemy (Psalm 8:2)</td><td>Administration</td></tr><tr><td>Child</td><td>Under tutors</td><td>Simple faith, testimony, prayer to Abba</td><td>The household estate</td></tr><tr><td>Son</td><td>Led by the Spirit</td><td>Obedient service, discipline received</td><td>Wide stewardship</td></tr><tr><td>Heir</td><td>Faithful steward</td><td>Responsibility for assignments</td><td>Full co-rule</td></tr><tr><td>Co-heir</td><td>Shares Christ’s mission</td><td>Kingdom mandate and manifestation</td><td>None: trusted with all in His time</td></tr></tbody></table></div></div>`;
+const n=21;
+const html=`<section class="lk-t" id="lk-k21"><h2>22. ${K.t}</h2><p class="lk-tag">${K.lead}</p>
+<div class="k22t" style="margin:6px 0 12px"><button class="btn" data-k22="pray">${I.play} Pray this key</button> <button class="btn" data-k22="share">Share</button> <button class="btn" data-k22="copy">${I.copy} Copy</button> <button class="btn" data-k22="pdf">${I.print} Export PDF</button></div>
+<h3>Meaning, patterns, explanation and scriptural proof</h3><ul>${K.secs.map((s,j)=>`<li><b>${j+1}. ${s[0]}.</b> ${s[1]} ${s[2].map(rf).join(' ')}</li>`).join('')}</ul>
+${tbl}${cit()}${finder()}
+<div class="lk-link"><b>Why this removes dominion when missing:</b> ${LINK}</div>
+<div class="lk-pray"><h3>Prayer pattern</h3>${K.pts.map((p,j)=>`<label class="lk-step${dn[n+'-'+j]?' lk-done':''}"><input type="checkbox" data-k="${n}-${j}"${dn[n+'-'+j]?' checked':''}><span>${p}</span></label>`).join('')}<p class="decree">${K.decree}</p></div>
+<p class="lk-next">This key completes the study of twenty-two keys.</p></section>`;
+const prev=document.getElementById('lk-k20'),fin=document.getElementById('lk-final');
+if(prev){prev.insertAdjacentHTML('afterend',html);const nx=prev.querySelector('.lk-next');if(nx)nx.innerHTML='<button class="lk-nb" data-lkn="21">Go to 22</button>'}
+else fin.insertAdjacentHTML('beforebegin',html);
+const NUM=s=>prev?s.replace(/twenty-one/g,'twenty-two').replace(/Twenty-one/g,'Twenty-two'):s.replace(/fifteen/g,'twenty-two').replace(/Fifteen/g,'Twenty-two');
+['lk-intro','lk-final'].forEach(id=>{const e=document.getElementById(id);e.innerHTML=NUM(e.innerHTML)});
+const hp=LR.querySelector('.sh p');if(hp)hp.textContent=NUM(hp.textContent);
+const ch=LR.querySelector('.lk-chain');
+if(ch)ch.insertAdjacentHTML('beforeend',`<div><button class="lk-nb" data-lkn="21">22</button><span><b>Citizenship and Sonship:</b> Grow from infant to co-heir and be trusted with the mandate</span></div>`);
+const bar=document.getElementById('lk-bar'),nums=bar.querySelectorAll('.lk-num'),b22=`<button class="btn lk-num" data-lkn="21" title="${K.t}" aria-label="Key 22: ${K.t}">22</button>`;
+if(nums.length)nums[nums.length-1].insertAdjacentHTML('afterend',b22);else bar.insertAdjacentHTML('beforeend',b22+'<button class="btn" data-k22="pdf">Export PDF</button>');
+const refsText=()=>K.secs.map((s,i)=>`${i+1}. ${s[0]}\n${s[1].replace(/<[^>]+>/g,'')}\n`+s[2].map(r=>SCR[r]?`${r} (KJV): ${SCR[r]}`:'').filter(Boolean).join('\n')).join('\n\n');
+const text=()=>`Key 22: ${K.t}\n${K.lead}\n\n${refsText()}\n\nPrayer points:\n${K.pts.map((p,i)=>`${i+1}. ${p}`).join('\n')}\n\n${K.decree}\n\nKingdom Capacity Blueprint`;
+document.addEventListener('click',e=>{
+ const r=e.target.closest('.k22-ref');
+ if(r){document.getElementById('lk-mr').textContent=r.dataset.r;document.getElementById('lk-mt').textContent=SCR[r.dataset.r]?'“'+SCR[r.dataset.r]+'”':'Open this passage in your Bible.';document.getElementById('lk-m').classList.add('o');return}
+ const b=e.target.closest('[data-k22]');if(!b)return;const a=b.dataset.k22;
+ if(a==='pray')startPrayer(mkSteps({title:'Key 22: Citizenship and Sonship',refs:['John 1:12','Galatians 4:6-7','Romans 8:19-21'],points:K.pts,decree:K.decree}));
+ else if(a==='copy')copyText(text(),'Key copied');
+ else if(a==='share'){const t=text();if(navigator.share)navigator.share({title:K.t,text:t}).catch(()=>{});else{window.open('https://wa.me/?text='+encodeURIComponent(t.slice(0,3500)),'_blank','noopener');copyText(t,'Copied for sharing')}}
+ else if(a==='pdf'){const o=document.title;document.title='Citizenship and Sonship in the Kingdom';toast('Choose “Save as PDF” in the print dialog');setTimeout(()=>{window.print();document.title=o},500)}
+});
+document.addEventListener('change',e=>{const c=e.target;if(!c.dataset||!c.dataset.k22c)return;S[c.dataset.k22c]=c.checked?1:0;sv();
+ const box=c.closest('.pf22');if(c.dataset.k22c[0]==='c'){const on=CIT.filter((x,i)=>S['c'+i]).length;box.querySelector('.k22bar i').style.width=on/5*100+'%';document.getElementById('k22n').textContent=on}
+ else{const e2=stg();box.querySelector('.k22lad').innerHTML=ST.map((s,i)=>`<span class="${e2<0||i<e2?'on':''}${i===e2?' ed':''}">${s[0]}</span>`).join('');document.getElementById('k22m').innerHTML=e2<0?'All marks ticked. Keep maturing: train others as sons and stay faithful.':`Your growth edge is <b>${ST[e2][0]}</b> (${ST[e2][1]}). Next step: ${ST[e2][2]}`}});
 })();
 </script>
 </body>
